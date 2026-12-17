@@ -1,0 +1,2234 @@
+{
+  "source": "https://www.acclerotech.com",
+  "counts": {
+    "solutions": 200,
+    "blog": 20,
+    "offerings": 12
+  },
+  "offerings": [
+    {
+      "id": 1,
+      "name": "Industry Workflow Optimization",
+      "description": "Workflows specific to an industry or company, including those with customers, suppliers, partners and regulators."
+    },
+    {
+      "id": 2,
+      "name": "Business Workflow Optimization",
+      "description": "Common internal and external business workflows, automated so action keeps pace with information."
+    },
+    {
+      "id": 3,
+      "name": "Engineering Talent Optimization",
+      "description": "Deep-generalist engineers who join your team or deliver defined work packets."
+    },
+    {
+      "id": 4,
+      "name": "AI Optimization",
+      "description": "AI applied where it improves a defined workflow or task."
+    },
+    {
+      "id": 5,
+      "name": "Cloud & Migration Optimization",
+      "description": "Cloud foundations and controlled workload transitions."
+    },
+    {
+      "id": 6,
+      "name": "Integration Optimization",
+      "description": "Data and actions that move reliably across systems."
+    },
+    {
+      "id": 7,
+      "name": "Product & Custom Software Optimization",
+      "description": "Software built around clear user and workflow needs."
+    },
+    {
+      "id": 8,
+      "name": "Data & BI Optimization",
+      "description": "Reliable data and reporting for actionable insight."
+    },
+    {
+      "id": 9,
+      "name": "DevOps & Release Optimization",
+      "description": "Control over how changes flow into production."
+    },
+    {
+      "id": 10,
+      "name": "Security & Compliance Optimization",
+      "description": "Identity, access, protection and auditability."
+    },
+    {
+      "id": 11,
+      "name": "Quality & Performance Optimization",
+      "description": "Evidence that a system works and performs as intended."
+    },
+    {
+      "id": 12,
+      "name": "Operations & Support Optimization",
+      "description": "Run-state monitoring, support and ongoing improvement."
+    }
+  ],
+  "solutions": [
+    {
+      "title": "Adding a Copilot Studio Agent to SharePoint",
+      "slug": "adding-a-copilot-studio-agent-to-sharepoint",
+      "type": "How-to & Accelerator",
+      "kpi": "",
+      "summary": "Explains adding a Copilot Studio agent to existing SharePoint sites.",
+      "industry": "Cross-industry",
+      "offering": "AI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/adding-a-copilot-studio-agent-to-sharepoint"
+    },
+    {
+      "title": "Administrative Efficiency Guidance Agent – AI-Driven Administrative Cost Ratio Optimization",
+      "slug": "administrative-efficiency-guidance-agent-ai-driven-administrative-cost-ratio-optimization",
+      "type": "Guidance Agent",
+      "kpi": "Administrative Cost Ratio Optimization",
+      "summary": "Removes friction before it compounds into added cost.",
+      "industry": "Government",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/administrative-efficiency-guidance-agent-%E2%80%93-ai-driven-administrative-cost-ratio-optimization"
+    },
+    {
+      "title": "AI Powered LNG Cargo Routing Copilot",
+      "slug": "ai-powered-lng-cargo-routing-copilot",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Helps planners make faster LNG routing decisions.",
+      "industry": "Oil & Gas",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/ai-powered-lng-cargo-routing-copilot"
+    },
+    {
+      "title": "AI-Driven Demand Insights: Predictive Visibility for Stable Gas Supply",
+      "slug": "ai-driven-demand-insights-predictive-visibility-for-stable-gas-supply",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Forecasts gas consumption peaks and anomalies to guide supply planning.",
+      "industry": "Utilities",
+      "offering": "Data & BI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/ai%E2%80%91driven-demand-insights%3A-predictive-visibility-for-stable-gas-supply"
+    },
+    {
+      "title": "AI-Driven Outage Readiness Intelligence Board",
+      "slug": "ai-driven-outage-readiness-intelligence-board",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Shows real-time outage preparedness and needed actions.",
+      "industry": "Utilities",
+      "offering": "Data & BI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/ai%E2%80%91driven-outage-readiness-intelligence-board"
+    },
+    {
+      "title": "AI-Driven Renewable Asset Performance Intelligence",
+      "slug": "ai-driven-renewable-asset-performance-intelligence",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Turns solar and wind data into explained performance insights.",
+      "industry": "Renewables & Clean Fuels",
+      "offering": "Data & BI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/ai%E2%80%91driven-renewable-asset-performance-intelligence"
+    },
+    {
+      "title": "AI-Driven Renewable Work Priority Evaluator",
+      "slug": "ai-driven-renewable-work-priority-evaluator",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Ranks renewable maintenance jobs by priority.",
+      "industry": "Renewables & Clean Fuels",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/ai%E2%80%91driven-renewable-work-priority-evaluator"
+    },
+    {
+      "title": "AI-Driven SAF Certificate & Transaction Management System",
+      "slug": "ai-driven-saf-certificate-transaction-management-system",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Automates SAF certificate issuance, transfers, and audit workflows.",
+      "industry": "Renewables & Clean Fuels",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/ai%E2%80%91driven-saf-certificate-%26-transaction-management-system"
+    },
+    {
+      "title": "AI-Driven Turnaround & Permit Intelligence System",
+      "slug": "ai-driven-turnaround-permit-intelligence-system",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Centralizes tasks and permits, flagging high-risk items.",
+      "industry": "Oil & Gas",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/ai%E2%80%91driven-turnaround-%26-permit-intelligence-system"
+    },
+    {
+      "title": "AI-Enabled Dashboard for Proactive Kiwi Season Management",
+      "slug": "ai-enabled-dashboard-for-proactive-kiwi-season-management",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Dashboard giving in-season harvest visibility and grower transparency.",
+      "industry": "Agriculture",
+      "offering": "Data & BI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/ai%E2%80%91enabled-dashboard-for-proactive-kiwi-season-management"
+    },
+    {
+      "title": "AI-Powered Predictive Maintenance Simulator",
+      "slug": "ai-powered-predictive-maintenance-simulator",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Classifies asset health to detect degradation early.",
+      "industry": "Manufacturing",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/ai%E2%80%91powered-predictive-maintenance-simulator"
+    },
+    {
+      "title": "Alarm Triage & Health Prioritization: Turning Alarm into Actionable Intelligence",
+      "slug": "alarm-triage-health-prioritization-turning-alarm-into-actionable-intelligence",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Groups alarm floods into clusters and ranks actions for operators.",
+      "industry": "Manufacturing",
+      "offering": "Operations & Support Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/alarm-triage-%26-health-prioritization%3A-turning-alarm-into-actionable-intelligence"
+    },
+    {
+      "title": "Asset Health Guidance Agent – AI-Driven Asset Health Index Strengthening",
+      "slug": "asset-health-guidance-agent-ai-driven-asset-health-index-strengthening",
+      "type": "Guidance Agent",
+      "kpi": "Asset Health Index Strengthening",
+      "summary": "Intervenes before known asset risks compound.",
+      "industry": "Utilities",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/utilities-asset-health-guidance-agent-%E2%80%93-ai-driven-asset-health-index-strengthening"
+    },
+    {
+      "title": "Asset Integrity Guidance Agent – AI-Driven Asset Integrity Index Transformation",
+      "slug": "asset-integrity-guidance-agent-ai-driven-asset-integrity-index-transformation",
+      "type": "Guidance Agent",
+      "kpi": "Asset Integrity Index Transformation",
+      "summary": "Escalates risk while integrity can still be preserved.",
+      "industry": "Mining",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/asset-integrity-guidance-agent-%E2%80%93-ai-driven-asset-integrity-index-transformation"
+    },
+    {
+      "title": "Asset Utilization Guidance Agent – AI-Driven Asset Utilization Rate Improvement",
+      "slug": "asset-utilization-guidance-agent-ai-driven-asset-utilization-rate-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Asset Utilization Rate Improvement",
+      "summary": "Enforces timely routing, maintenance, and sequencing decisions.",
+      "industry": "Oil & Gas",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/asset-utilization-guidance-agent-%E2%80%93-ai-driven-asset-utilization-rate-improvement"
+    },
+    {
+      "title": "Assured Maintenance Prioritization for Nuclear Operation",
+      "slug": "assured-maintenance-prioritization-for-nuclear-operation",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Ranks equipment maintenance by risk and consequence.",
+      "industry": "Utilities",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/assured-maintenance-prioritization-for-nuclear-operation"
+    },
+    {
+      "title": "Audit Risk Reduction Agent – AI-Driven Audit Finding Count Reduction",
+      "slug": "audit-risk-reduction-agent-ai-driven-audit-finding-count-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Audit Finding Count Reduction",
+      "summary": "Corrects execution drift while deviations are small.",
+      "industry": "Cross-industry",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/compliance-guidance-agent-%E2%80%93-ai-driven-audit-finding-count-reduction"
+    },
+    {
+      "title": "Automated Document Intelligence",
+      "slug": "automated-document-intelligence",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Extracts and visualizes data from email attachments automatically.",
+      "industry": "Cross-industry",
+      "offering": "Data & BI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/automated-document-intelligence"
+    },
+    {
+      "title": "Azure Active Directory & Power Automate Integration",
+      "slug": "azure-active-directory-power-automate-integration",
+      "type": "Integration",
+      "kpi": "",
+      "summary": "Automates user creation and Office 365 license assignment.",
+      "industry": "Cross-industry",
+      "offering": "Integration Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/azure-active-directory-%26-power-automate-integration"
+    },
+    {
+      "title": "Backlog Value Guidance Agent – AI-Driven Backlog Value Growth",
+      "slug": "backlog-value-guidance-agent-ai-driven-backlog-value-growth",
+      "type": "Guidance Agent",
+      "kpi": "Backlog Value Growth",
+      "summary": "Intervenes early on risk while commitments are active.",
+      "industry": "Construction",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/backlog-value-guidance-agent-%E2%80%93-ai-driven-backlog-value-growth"
+    },
+    {
+      "title": "Banking Capital & Risk Guidance Agent – AI-Driven RAROC Improvement",
+      "slug": "banking-capital-risk-guidance-agent-ai-driven-raroc-improvement",
+      "type": "Guidance Agent",
+      "kpi": "RAROC Improvement",
+      "summary": "Closes the gap between risk insight and action.",
+      "industry": "Banking",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/banking-capital-%26-risk-guidance-agent-%E2%80%93-ai-driven-raroc-improvement"
+    },
+    {
+      "title": "Banking Compliance Guidance Agent – AI-Driven Regulatory Compliance Rate Improvement",
+      "slug": "banking-compliance-guidance-agent-ai-driven-regulatory-compliance-rate-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Regulatory Compliance Rate Improvement",
+      "summary": "Closes execution gaps before they become violations.",
+      "industry": "Banking",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/banking-compliance-guidance-agent-%E2%80%93-ai-driven-regulatory-compliance-rate-improvement"
+    },
+    {
+      "title": "Banking Customer Experience Guidance Agent – AI-Driven NPS Improvement",
+      "slug": "banking-customer-experience-guidance-agent-ai-driven-nps-improvement",
+      "type": "Guidance Agent",
+      "kpi": "NPS Improvement",
+      "summary": "Detects service gaps before they affect trust.",
+      "industry": "Banking",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/banking-customer-experience-guidance-agent-%E2%80%93-ai-driven-nps-improvement"
+    },
+    {
+      "title": "Basket Value Guidance Agent – AI-Driven Average Basket Size Maximization",
+      "slug": "basket-value-guidance-agent-ai-driven-average-basket-size-maximization",
+      "type": "Guidance Agent",
+      "kpi": "Average Basket Size Maximization",
+      "summary": "Prompts suggestions while shoppers are still deciding.",
+      "industry": "Retail",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/basket-value-guidance-agent-%E2%80%93-ai-driven-average-basket-size-maximization"
+    },
+    {
+      "title": "Batch Yield & Energy Efficiency Monitor: AI-Driven Visibility for Smarter Production",
+      "slug": "batch-yield-energy-efficiency-monitor-ai-driven-visibility-for-smarter-production",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Monitors yield and energy use, flagging deviations early.",
+      "industry": "Manufacturing",
+      "offering": "Data & BI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/batch-yield-%26-energy-efficiency-monitor%3A-ai%E2%80%91driven-visibility-for-smarter-production"
+    },
+    {
+      "title": "Benefit Execution Optimizer Agent – AI-Driven Unclaimed Benefits Minimization",
+      "slug": "benefit-execution-optimizer-agent-ai-driven-unclaimed-benefits-minimization",
+      "type": "Guidance Agent",
+      "kpi": "Unclaimed Benefits Minimization",
+      "summary": "Closes loops before eligibility windows expire.",
+      "industry": "Government",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/benefits-realization-guidance-agent-%E2%80%93-ai-driven-unclaimed-benefits-minimization"
+    },
+    {
+      "title": "Berth & Terminal Slot Optimizer: AI-Driven Scheduling Clarity",
+      "slug": "berth-terminal-slot-optimizer-ai-driven-scheduling-clarity",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Detects slot conflicts early and recommends arrangements.",
+      "industry": "Logistics",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/berth-%26-terminal-slot-optimizer%3A-ai%E2%80%91driven-scheduling-clarity"
+    },
+    {
+      "title": "Bid Win Rate Guidance Agent – AI-Driven Bid Win Rate Elevation",
+      "slug": "bid-win-rate-guidance-agent-ai-driven-bid-win-rate-elevation",
+      "type": "Guidance Agent",
+      "kpi": "Bid Win Rate Elevation",
+      "summary": "Enforces timely decisions while pursuits are flexible.",
+      "industry": "Construction",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/bid-win-rate-guidance-agent-%E2%80%93-ai-driven-bid-win-rate-elevation"
+    },
+    {
+      "title": "Biofuel Compliance & Documentation Assistant: AI-Driven Audit Readiness & Evidence Intelligence",
+      "slug": "biofuel-compliance-documentation-assistant-ai-driven-audit-readiness-evidence-intelligence",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Organizes biofuel documentation and highlights evidence gaps.",
+      "industry": "Renewables & Clean Fuels",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/biofuel-compliance-%26-documentation-assistant%3A-ai%E2%80%91driven-audit-readiness-%26-evidence-intelligence"
+    },
+    {
+      "title": "Brand Health Guidance Agent – AI-Driven Brand Health Strengthening",
+      "slug": "brand-health-guidance-agent-ai-driven-brand-health-strengthening",
+      "type": "Guidance Agent",
+      "kpi": "Brand Health Strengthening",
+      "summary": "Flags execution gaps before trust erodes.",
+      "industry": "Food & Beverage",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/brand-health-guidance-agent-%E2%80%93-ai-driven-brand-health-strengthening"
+    },
+    {
+      "title": "Brand Health Guidance Agent – AI-Driven Retail Brand Health Score Enhancement",
+      "slug": "brand-health-guidance-agent-ai-driven-retail-brand-health-score-enhancement",
+      "type": "Guidance Agent",
+      "kpi": "Retail Brand Health Score Enhancement",
+      "summary": "Surfaces gaps between commitments and delivery early.",
+      "industry": "Retail",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/brand-health-guidance-agent-%E2%80%93-ai-driven-retail-brand-health-score-enhancement"
+    },
+    {
+      "title": "Capital Adequacy Guidance Agent – AI-Driven Capital Adequacy Ratio Improvement",
+      "slug": "capital-adequacy-guidance-agent-ai-driven-capital-adequacy-ratio-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Capital Adequacy Ratio Improvement",
+      "summary": "Keeps capital aligned with risk during decisions.",
+      "industry": "Insurance",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/capital-adequacy-guidance-agent-%E2%80%93-ai-driven-capital-adequacy-ratio-improvement"
+    },
+    {
+      "title": "Capsule CRM-Plumsail Documents Integration using Power Automate",
+      "slug": "capsule-crm-plumsail-documents-integration-using-power-automate",
+      "type": "Integration",
+      "kpi": "",
+      "summary": "Auto-creates documents when a Capsule CRM opportunity is added.",
+      "industry": "Cross-industry",
+      "offering": "Integration Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/capsule-crm-plumsail-documents-integration-using-power-automate"
+    },
+    {
+      "title": "Case Processing Guidance Agent – AI-Driven Processing Time per Case Minimization",
+      "slug": "case-processing-guidance-agent-ai-driven-processing-time-per-case-minimization",
+      "type": "Guidance Agent",
+      "kpi": "Processing Time per Case Minimization",
+      "summary": "Keeps cases moving to avoid backlog.",
+      "industry": "Government",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/case-processing-guidance-agent-%E2%80%93-ai-driven-processing-time-per-case-minimization"
+    },
+    {
+      "title": "Change Order Prevention Guidance Agent – AI-Driven Change Order Ratio Acceleration",
+      "slug": "change-order-prevention-guidance-agent-ai-driven-change-order-ratio-acceleration",
+      "type": "Guidance Agent",
+      "kpi": "Change Order Ratio Acceleration",
+      "summary": "Resolves misalignment while scope is still flexible.",
+      "industry": "Construction",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/change-order-prevention-guidance-agent-%E2%80%93-ai-driven-change-order-ratio-acceleration"
+    },
+    {
+      "title": "Citizen Experience Guidance Agent – AI-Driven Citizen Satisfaction Score Elevation",
+      "slug": "citizen-experience-guidance-agent-ai-driven-citizen-satisfaction-score-elevation",
+      "type": "Guidance Agent",
+      "kpi": "Citizen Satisfaction Score Elevation",
+      "summary": "Restores clarity and ownership before frustration builds.",
+      "industry": "Government",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/citizen-experience-guidance-agent-%E2%80%93-ai-driven-citizen-satisfaction-score-elevation"
+    },
+    {
+      "title": "Claims Cost Control Guidance Agent – AI-Driven Loss Adjustment Expense Ratio Reduction",
+      "slug": "claims-cost-control-guidance-agent-ai-driven-loss-adjustment-expense-ratio-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Loss Adjustment Expense Ratio Reduction",
+      "summary": "Enforces earlier claims decisions to cut expenses.",
+      "industry": "Insurance",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/claims-cost-control-guidance-agent-%E2%80%93-ai-driven-loss-adjustment-expense-ratio-reduction"
+    },
+    {
+      "title": "Claims Processing Guidance Agent – AI-Driven Claims Processing Time Reduction",
+      "slug": "claims-processing-guidance-agent-ai-driven-claims-processing-time-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Claims Processing Time Reduction",
+      "summary": "Enforces decision discipline at every handoff.",
+      "industry": "Insurance",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/claims-processing-guidance-agent-%E2%80%93-ai-driven-claims-processing-time-reduction"
+    },
+    {
+      "title": "Claims Satisfaction Guidance Agent – AI-Driven Claims Satisfaction Boost",
+      "slug": "claims-satisfaction-guidance-agent-ai-driven-claims-satisfaction-boost",
+      "type": "Guidance Agent",
+      "kpi": "Claims Satisfaction Boost",
+      "summary": "Monitors live claims and prompts timely communication.",
+      "industry": "Insurance",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/claims-satisfaction-guidance-agent-%E2%80%93-ai-driven-claims-satisfaction-boost"
+    },
+    {
+      "title": "Client Satisfaction Guidance Agent – AI-Driven Client Satisfaction Increase",
+      "slug": "client-satisfaction-guidance-agent-ai-driven-client-satisfaction-increase",
+      "type": "Guidance Agent",
+      "kpi": "Client Satisfaction Increase",
+      "summary": "Acts while client interactions can still be recovered.",
+      "industry": "Construction",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/client-satisfaction-guidance-agent-%E2%80%93-ai-driven-client-satisfaction-increase"
+    },
+    {
+      "title": "Commodity Value Guidance Agent – AI-Driven Realized Commodity Value Maximization",
+      "slug": "commodity-value-guidance-agent-ai-driven-realized-commodity-value-maximization",
+      "type": "Guidance Agent",
+      "kpi": "Realized Commodity Value Maximization",
+      "summary": "Enforces pricing discipline before physical commitment.",
+      "industry": "Oil & Gas",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/commodity-value-guidance-agent-%E2%80%93-ai-driven-realized-commodity-value-maximization"
+    },
+    {
+      "title": "Compliance Guidance Agent – AI-Driven Quality Compliance Assurance",
+      "slug": "compliance-guidance-agent-ai-driven-quality-compliance-assurance",
+      "type": "Guidance Agent",
+      "kpi": "Quality Compliance Assurance",
+      "summary": "Intervenes before deviations become rework.",
+      "industry": "Manufacturing",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/compliance-guidance-agent-%E2%80%93-ai-driven-quality-compliance-assurance"
+    },
+    {
+      "title": "Compliance Guidance Agent – AI-Driven Regulatory Compliance Assurance",
+      "slug": "compliance-guidance-agent-ai-driven-regulatory-compliance-assurance",
+      "type": "Guidance Agent",
+      "kpi": "Regulatory Compliance Assurance",
+      "summary": "Enforces guardrails at the point of execution.",
+      "industry": "Oil & Gas",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/compliance-guidance-agent-%E2%80%93-ai-driven-regulatory-compliance-assurance"
+    },
+    {
+      "title": "Compliance Guidance Agent – AI-Driven Regulatory Compliance Score Improvement",
+      "slug": "compliance-guidance-agent-ai-driven-regulatory-compliance-score-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Regulatory Compliance Score Improvement",
+      "summary": "Enforces discipline when decisions are made.",
+      "industry": "Insurance",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/compliance-guidance-agent-%E2%80%93-ai-driven-regulatory-compliance-score-improvement"
+    },
+    {
+      "title": "Conversion Guidance Agent – AI-Driven Conversion Rate Improvement",
+      "slug": "conversion-guidance-agent-ai-driven-conversion-rate-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Conversion Rate Improvement",
+      "summary": "Responds to shopper hesitation as decisions form.",
+      "industry": "Retail",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/conversion-guidance-agent-%E2%80%93-ai-driven-conversion-rate-improvement"
+    },
+    {
+      "title": "Conversion Guidance Agent – AI-Driven Customer Retention Rate Maximization",
+      "slug": "conversion-guidance-agent-ai-driven-customer-retention-rate-maximization",
+      "type": "Guidance Agent",
+      "kpi": "Customer Retention Rate Maximization",
+      "summary": "Responds to live intent signals while customers decide.",
+      "industry": "Retail",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/conversion-guidance-agent-%E2%80%93-ai-driven-customer-retention-rate-maximization"
+    },
+    {
+      "title": "Copilot Studio inline Base64-encoded images",
+      "slug": "copilot-studio-inline-base64-encoded-images",
+      "type": "How-to & Accelerator",
+      "kpi": "",
+      "summary": "Displays inline images within Copilot Studio chat interfaces.",
+      "industry": "Cross-industry",
+      "offering": "AI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/copilot-studio-inline-base64-encoded-images"
+    },
+    {
+      "title": "Cost Efficiency Guidance Agent – AI-Driven Cost per Unit Reduction",
+      "slug": "cost-efficiency-guidance-agent-ai-driven-cost-per-unit-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Cost per Unit Reduction",
+      "summary": "Corrects marginal cost drift during active runs.",
+      "industry": "Manufacturing",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/cost-efficiency-guidance-agent-%E2%80%93-ai-driven-cost-per-unit-reduction"
+    },
+    {
+      "title": "Cost-per-Ton Guidance Agent – AI-Driven Operating Cost per Ton Reduction",
+      "slug": "cost-per-ton-guidance-agent-ai-driven-operating-cost-per-ton-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Operating Cost per Ton Reduction",
+      "summary": "Closes the gap between awareness and action to cut costs.",
+      "industry": "Mining",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/cost-per-ton-guidance-agent-%E2%80%93-ai-driven-operating-cost-per-ton-reduction"
+    },
+    {
+      "title": "Curtailment Recommendation Assistant: AI-Driven Surplus Detection & Optimized Curtailment Planning",
+      "slug": "curtailment-recommendation-assistant-ai-driven-surplus-detection-optimized-curtailment-pla",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Finds renewable surplus and recommends curtailment windows.",
+      "industry": "Renewables & Clean Fuels",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/curtailment-recommendation-assistant%3A-ai%E2%80%91driven-surplus-detection-%26-optimized-curtailment-planning"
+    },
+    {
+      "title": "Customer Experience Guidance Agent – AI-Driven Net Promoter Score Increase",
+      "slug": "customer-experience-guidance-agent-ai-driven-net-promoter-score-increase",
+      "type": "Guidance Agent",
+      "kpi": "Net Promoter Score Increase",
+      "summary": "Intervenes during live patient interactions.",
+      "industry": "Healthcare",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/customer-experience-guidance-agent-%E2%80%93-ai-driven-net-promoter-score-increase"
+    },
+    {
+      "title": "Customer Experience Guidance Agent – AI-Driven Net Promoter Score Strengthening",
+      "slug": "customer-experience-guidance-agent-ai-driven-net-promoter-score-strengthening",
+      "type": "Guidance Agent",
+      "kpi": "Net Promoter Score Strengthening",
+      "summary": "Intervenes during deliveries before dissatisfaction hardens.",
+      "industry": "Logistics",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/customer-experience-guidance-agent-%E2%80%93-ai-driven-net-promoter-score-strengthening"
+    },
+    {
+      "title": "Customer Experience Guidance Agent – AI-Driven Retail Net Promoter Score Elevation",
+      "slug": "customer-experience-guidance-agent-ai-driven-retail-net-promoter-score-elevation",
+      "type": "Guidance Agent",
+      "kpi": "Retail Net Promoter Score Elevation",
+      "summary": "Intervenes before dissatisfaction turns into churn.",
+      "industry": "Retail",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/customer-experience-guidance-agent-%E2%80%93-ai-driven-retail-net-promoter-score-elevation"
+    },
+    {
+      "title": "Customer Satisfaction Guidance Agent – AI-Driven Customer Satisfaction Score Boost",
+      "slug": "customer-satisfaction-guidance-agent-ai-driven-customer-satisfaction-score-boost",
+      "type": "Guidance Agent",
+      "kpi": "Customer Satisfaction Score Boost",
+      "summary": "Reinforces follow-through when commitments are at risk.",
+      "industry": "Utilities",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/customer-satisfaction-guidance-agent-%E2%80%93-ai-driven-customer-satisfaction-score-boost"
+    },
+    {
+      "title": "Customer Value Guidance Agent – AI-Driven Customer Lifetime Value Maximization",
+      "slug": "customer-value-guidance-agent-ai-driven-customer-lifetime-value-maximization",
+      "type": "Guidance Agent",
+      "kpi": "Customer Lifetime Value Maximization",
+      "summary": "Intervenes while customer relationships are healthy.",
+      "industry": "Retail",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/customer-value-guidance-agent-%E2%80%93-ai-driven-customer-lifetime-value-maximization"
+    },
+    {
+      "title": "DataMate – Conversational Record Management",
+      "slug": "datamate-conversational-record-management",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Creates, reads, updates, and deletes records through a chat interface.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/datamate-%E2%80%93-conversational-record-management"
+    },
+    {
+      "title": "Demand Inventory Risk Advisor Agent – AI-Driven Markdown Percentage Minimization",
+      "slug": "demand-inventory-risk-advisor-agent-ai-driven-markdown-percentage-minimization",
+      "type": "Guidance Agent",
+      "kpi": "Markdown Percentage Minimization",
+      "summary": "Moves pricing decisions forward while options exist.",
+      "industry": "Retail",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/markdown-control-guidance-agent-%E2%80%93-ai-driven-markdown-percentage-minimization"
+    },
+    {
+      "title": "Demand Response Participation Guidance Agent – AI-Driven Demand Response Participation Increase",
+      "slug": "demand-response-participation-guidance-agent-ai-driven-demand-response-participation-incre",
+      "type": "Guidance Agent",
+      "kpi": "Demand Response Participation Increase",
+      "summary": "Reinforces engagement while response windows are open.",
+      "industry": "Utilities",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/demand-response-participation-guidance-agent-%E2%80%93-ai-driven-demand-response-participation-increase"
+    },
+    {
+      "title": "Digital Adoption Guidance Agent – AI-Driven Digital Adoption Rate Elevation",
+      "slug": "digital-adoption-guidance-agent-ai-driven-digital-adoption-rate-elevation",
+      "type": "Guidance Agent",
+      "kpi": "Digital Adoption Rate Elevation",
+      "summary": "Keeps work on the intended digital path before habits reset.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/digital-adoption-guidance-agent-%E2%80%93-ai-driven-digital-adoption-rate-elevation"
+    },
+    {
+      "title": "Digital Maturity Guidance Agent – AI-Driven Digital Maturity Elevation",
+      "slug": "digital-maturity-guidance-agent-ai-driven-digital-maturity-elevation",
+      "type": "Guidance Agent",
+      "kpi": "Digital Maturity Elevation",
+      "summary": "Enforces earlier decisions while digital advantage remains.",
+      "industry": "Construction",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/digital-maturity-guidance-agent-%E2%80%93-ai-driven-digital-maturity-elevation"
+    },
+    {
+      "title": "Digital-Twin Lite: Intelligent Pipeline Optimization for Safer, Stable Gas Networks",
+      "slug": "digital-twin-lite-intelligent-pipeline-optimization-for-safer-stable-gas-networks",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Lightweight pipeline model suggesting pressure and flow adjustments.",
+      "industry": "Utilities",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/digital%E2%80%91twin-lite%3A-intelligent-pipeline-optimization-for-safer%2C-stable-gas-networks"
+    },
+    {
+      "title": "Document & Evidence Assistant – AI-Driven Readiness and Resolution",
+      "slug": "document-evidence-assistant-ai-driven-readiness-and-resolution",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Checks document completeness for faster case resolution.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/document-%26-evidence-assistant---ai%E2%80%91driven-readiness-and-resolution"
+    },
+    {
+      "title": "Document Verify Mate – Automated Document Submission",
+      "slug": "document-verify-mate-automated-document-submission",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Uploads, validates, and routes documents to reviewers through chat.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/document-verify-mate-%E2%80%93-automated-document-submission"
+    },
+    {
+      "title": "Downtime Prevention Guidance Agent – AI-Driven Equipment Downtime Percentage Reduction",
+      "slug": "downtime-prevention-guidance-agent-ai-driven-equipment-downtime-percentage-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Equipment Downtime Percentage Reduction",
+      "summary": "Prompts preventive adjustments while the line keeps running.",
+      "industry": "Manufacturing",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/downtime-prevention-guidance-agent-%E2%80%93-ai-driven-equipment-downtime-percentage-reduction"
+    },
+    {
+      "title": "Downtime Prevention Guidance Agent – AI-Driven Equipment Downtime Reduction",
+      "slug": "downtime-prevention-guidance-agent-ai-driven-equipment-downtime-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Equipment Downtime Reduction",
+      "summary": "Prompts early action before minor issues cause outages.",
+      "industry": "Oil & Gas",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/downtime-prevention-guidance-agent-%E2%80%93-ai-driven-equipment-downtime-reduction"
+    },
+    {
+      "title": "Downtime Recovery Guidance Agent – AI-Driven Unplanned Downtime and Recovery Time Reduction",
+      "slug": "downtime-recovery-guidance-agent-ai-driven-unplanned-downtime-and-recovery-time-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Unplanned Downtime and Recovery Time Reduction",
+      "summary": "Closes the gap between fault detection and fix.",
+      "industry": "Manufacturing",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/downtime-recovery-guidance-agent-%E2%80%93-ai-driven-unplanned-downtime-and-recovery-time-reduction"
+    },
+    {
+      "title": "Early Defect Intervention Agent – AI-Driven Product Recall Rate Enhancement",
+      "slug": "early-defect-intervention-agent-ai-driven-product-recall-rate-enhancement",
+      "type": "Guidance Agent",
+      "kpi": "Product Recall Rate Enhancement",
+      "summary": "Moves containment decisions forward while exposure is limited.",
+      "industry": "Retail",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/product-safety-guidance-agent-%E2%80%93-ai-driven-product-recall-rate-enhancement"
+    },
+    {
+      "title": "Electrolyzer Scheduling Advisor: AI-Optimized Hydrogen Production",
+      "slug": "electrolyzer-scheduling-advisor-ai-optimized-hydrogen-production",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Recommends electrolyzer run and pause windows.",
+      "industry": "Renewables & Clean Fuels",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/electrolyzer-scheduling-advisor%3A-ai%E2%80%91optimized-hydrogen-production"
+    },
+    {
+      "title": "Emissions Discipline Guidance Agent – AI-Driven Emissions Intensity Reduction",
+      "slug": "emissions-discipline-guidance-agent-ai-driven-emissions-intensity-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Emissions Intensity Reduction",
+      "summary": "Flags operating drift early to limit emissions.",
+      "industry": "Oil & Gas",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/emissions-discipline-guidance-agent-%E2%80%93-ai-driven-emissions-intensity-reduction"
+    },
+    {
+      "title": "Employee Track Agent – AI-Powered Employee Record Management",
+      "slug": "employee-track-agent-ai-powered-employee-record-management",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Adds, searches, and validates employee records via chat and Excel.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/employee-track-agent-%E2%80%93-ai-powered-employee-record-management"
+    },
+    {
+      "title": "Energy Cost Guidance Agent – AI-Driven Energy Cost per Ton Reduction",
+      "slug": "energy-cost-guidance-agent-ai-driven-energy-cost-per-ton-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Energy Cost per Ton Reduction",
+      "summary": "Schedules high-power equipment around favorable rate windows.",
+      "industry": "Mining",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/energy-cost-guidance-agent-%E2%80%93-ai-driven-energy-cost-per-ton-reduction"
+    },
+    {
+      "title": "Environmental Closure Guidance Agent – AI-Driven Environmental Incident Rate Reduction",
+      "slug": "environmental-closure-guidance-agent-ai-driven-environmental-incident-rate-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Environmental Incident Rate Reduction",
+      "summary": "Forces closure on small risks before they grow.",
+      "industry": "Oil & Gas",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/environmental-closure-guidance-agent-%E2%80%93-ai-driven-environmental-incident-rate-reduction"
+    },
+    {
+      "title": "Environmental Compliance Guidance Agent – AI-Driven Construction Environmental Compliance Elevation",
+      "slug": "environmental-compliance-guidance-agent-ai-driven-construction-environmental-compliance-el",
+      "type": "Guidance Agent",
+      "kpi": "Construction Environmental Compliance Elevation",
+      "summary": "Intervenes while site conditions remain within bounds.",
+      "industry": "Construction",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/environmental-compliance-guidance-agent-%E2%80%93-ai-driven-construction-environmental-compliance-elevation"
+    },
+    {
+      "title": "Environmental Compliance Guidance Agent – AI-Driven Environmental Incident Rate Strengthening",
+      "slug": "environmental-compliance-guidance-agent-ai-driven-environmental-incident-rate-strengthenin",
+      "type": "Guidance Agent",
+      "kpi": "Environmental Incident Rate Strengthening",
+      "summary": "Corrects drift before environmental exposure becomes an incident.",
+      "industry": "Mining",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/environmental-compliance-guidance-agent-%E2%80%93-ai-driven-environmental-incident-rate-strengthening"
+    },
+    {
+      "title": "Environmental Compliance Guidance Agent – AI-Driven Environmental Violation Count Reduction",
+      "slug": "environmental-compliance-guidance-agent-ai-driven-environmental-violation-count-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Environmental Violation Count Reduction",
+      "summary": "Intervenes while conditions are still drifting.",
+      "industry": "Utilities",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/environmental-compliance-guidance-agent-%E2%80%93-ai-driven-environmental-violation-count-reduction"
+    },
+    {
+      "title": "Equipment Utilization Guidance Agent – AI-Driven Boosting Equipment Utilization",
+      "slug": "equipment-utilization-guidance-agent-ai-driven-boosting-equipment-utilization",
+      "type": "Guidance Agent",
+      "kpi": "Boosting Equipment Utilization",
+      "summary": "Interrupts idle time before productive minutes are lost.",
+      "industry": "Construction",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/equipment-utilization-guidance-agent-%E2%80%93-ai-driven-equipment-utilization-enhancement"
+    },
+    {
+      "title": "Equity Execution Guidance Agent – AI-Driven Equity Metrics Advancement",
+      "slug": "equity-execution-guidance-agent-ai-driven-equity-metrics-advancement",
+      "type": "Guidance Agent",
+      "kpi": "Equity Metrics Advancement",
+      "summary": "Corrects inconsistent handling before disparities widen.",
+      "industry": "Government",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/equity-execution-guidance-agent-%E2%80%93-ai-driven-equity-metrics-advancement"
+    },
+    {
+      "title": "Excel Automation Made Easy with Copilot Agent - Just Chat and Go!",
+      "slug": "excel-automation-made-easy-with-copilot-agent-just-chat-and-go",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Manages employee data in Excel through chat, using SharePoint and OneDrive.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/excel-automation-using-copilot-agent"
+    },
+    {
+      "title": "Expense Control Guidance Agent – AI-Driven Expense Ratio Reduction",
+      "slug": "expense-control-guidance-agent-ai-driven-expense-ratio-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Expense Ratio Reduction",
+      "summary": "Closes gaps between decisions and timely execution.",
+      "industry": "Insurance",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/expense-control-guidance-agent-%E2%80%93-ai-driven-expense-ratio-reduction"
+    },
+    {
+      "title": "Feedstock Sourcing Intelligence: AI-Driven Cost & Carbon-Aware Procurement",
+      "slug": "feedstock-sourcing-intelligence-ai-driven-cost-carbon-aware-procurement",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Compares suppliers on cost and carbon profiles.",
+      "industry": "Renewables & Clean Fuels",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/feedstock-sourcing-intelligence%3A-ai%E2%80%91driven-cost-%26-carbon%E2%80%91aware-procurement"
+    },
+    {
+      "title": "Field Productivity Guidance Agent – AI-Driven Workforce Productivity Boost",
+      "slug": "field-productivity-guidance-agent-ai-driven-workforce-productivity-boost",
+      "type": "Guidance Agent",
+      "kpi": "Workforce Productivity Boost",
+      "summary": "Removes interruptions like missing permits or stalled handoffs.",
+      "industry": "Oil & Gas",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/field-productivity-guidance-agent-%E2%80%93-ai-driven-workforce-productivity-boost"
+    },
+    {
+      "title": "Food Compliance Guidance Agent – AI-Driven Audit Readiness Assurance",
+      "slug": "food-compliance-guidance-agent-ai-driven-audit-readiness-assurance",
+      "type": "Guidance Agent",
+      "kpi": "Audit Readiness Assurance",
+      "summary": "Enforces control adherence during production and storage.",
+      "industry": "Food & Beverage",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/food-compliance-guidance-agent-%E2%80%93-ai-driven-audit-readiness-assurance"
+    },
+    {
+      "title": "Food Waste Reduction Guidance Agent – AI-Driven Food Waste Reduction",
+      "slug": "food-waste-reduction-guidance-agent-ai-driven-food-waste-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Food Waste Reduction",
+      "summary": "Intervenes on ordering and prep before write-offs.",
+      "industry": "Food & Beverage",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/food-waste-reduction-guidance-agent-%E2%80%93-ai-driven-food-waste-reduction"
+    },
+    {
+      "title": "Fraud Decision Guidance Agent – AI-Driven False Positive Reduction in Fraud Detection",
+      "slug": "fraud-decision-guidance-agent-ai-driven-false-positive-reduction-in-fraud-detection",
+      "type": "Guidance Agent",
+      "kpi": "False Positive Reduction in Fraud Detection",
+      "summary": "Evaluates context before triggering a block.",
+      "industry": "Insurance",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/fraud-decision-guidance-agent-%E2%80%93-ai-driven-false-positive-reduction-in-fraud-detection"
+    },
+    {
+      "title": "Fraud Prevention Guidance Agent – AI-Driven Fraud Rate Detection and Prevention",
+      "slug": "fraud-prevention-guidance-agent-ai-driven-fraud-rate-detection-and-prevention",
+      "type": "Guidance Agent",
+      "kpi": "Fraud Rate Detection and Prevention",
+      "summary": "Contains fraud early while exposure remains limited.",
+      "industry": "Government",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/fraud-prevention-guidance-agent-%E2%80%93-ai-driven-fraud-rate-detection-and-prevention"
+    },
+    {
+      "title": "Fraud Risk Guidance Agent – AI-Driven Fraud Detection Rate Strengthening",
+      "slug": "fraud-risk-guidance-agent-ai-driven-fraud-detection-rate-strengthening",
+      "type": "Guidance Agent",
+      "kpi": "Fraud Detection Rate Strengthening",
+      "summary": "Intervenes while exposure is still containable.",
+      "industry": "Insurance",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/fraud-risk-guidance-agent-%E2%80%93-ai-driven-fraud-detection-rate-strengthening"
+    },
+    {
+      "title": "Fuels Revenue per Operating Hour Agent – AI-Driven Revenue per Operating Hour Boost",
+      "slug": "fuels-revenue-per-operating-hour-agent-ai-driven-revenue-per-operating-hour-boost",
+      "type": "Guidance Agent",
+      "kpi": "Revenue per Operating Hour Boost",
+      "summary": "Steers monetization decisions during live operating hours.",
+      "industry": "Oil & Gas",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/pricing-%26-income-guidance-agent-%E2%80%93-ai-driven-revenue-per-operating-hour-boost"
+    },
+    {
+      "title": "Fulfillment Cost Guidance Agent – AI-Driven Fulfillment Cost per Order Improvement",
+      "slug": "fulfillment-cost-guidance-agent-ai-driven-fulfillment-cost-per-order-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Fulfillment Cost per Order Improvement",
+      "summary": "Acts while orders remain flexible.",
+      "industry": "Retail",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/fulfilment-cost-guidance-agent-%E2%80%93-ai-driven-fulfillment-cost-per-order-improvement"
+    },
+    {
+      "title": "Gen AI adoption in Power Platform with Prompt Columns in Microsoft Dataverse",
+      "slug": "gen-ai-adoption-in-power-platform-with-prompt-columns-in-microsoft-dataverse",
+      "type": "How-to & Accelerator",
+      "kpi": "",
+      "summary": "Adds generative AI to Power Platform solutions via Dataverse columns.",
+      "industry": "Cross-industry",
+      "offering": "AI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/gen-ai-adoption-in-power-platform-with-prompt-columns-in-microsoft-dataverse"
+    },
+    {
+      "title": "GitMate – Automated GitHub Commit Notifications",
+      "slug": "gitmate-automated-github-commit-notifications",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Fetches branch commits and emails them to the team.",
+      "industry": "Cross-industry",
+      "offering": "DevOps & Release Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/gitmate-%E2%80%93-automated-github-commit-notifications"
+    },
+    {
+      "title": "Grant Success Guidance Agent – AI-Driven Grant Award Success Rate Boost",
+      "slug": "grant-success-guidance-agent-ai-driven-grant-award-success-rate-boost",
+      "type": "Guidance Agent",
+      "kpi": "Grant Award Success Rate Boost",
+      "summary": "Strengthens grant proposals with data before submission.",
+      "industry": "Government",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/grant-success-guidance-agent-%E2%80%93-ai-driven-grant-award-success-rate-boost"
+    },
+    {
+      "title": "Grid Resilience Guidance Agent – AI-Driven Grid Resilience Score Strengthening",
+      "slug": "grid-resilience-guidance-agent-ai-driven-grid-resilience-score-strengthening",
+      "type": "Guidance Agent",
+      "kpi": "Grid Resilience Score Strengthening",
+      "summary": "Enforces coordination before stress escalates.",
+      "industry": "Utilities",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/grid-resilience-guidance-agent-%E2%80%93-ai-driven-grid-resilience-score-strengthening"
+    },
+    {
+      "title": "Hydrogen Hub Optimization & Allocation Copilot",
+      "slug": "hydrogen-hub-optimization-allocation-copilot",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Optimizes hydrogen distribution between producers and consumers.",
+      "industry": "Renewables & Clean Fuels",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/hydrogen-hub-optimization-%26-allocation-copilot"
+    },
+    {
+      "title": "Hydrogen Safety Monitoring & Governance Copilot",
+      "slug": "hydrogen-safety-monitoring-governance-copilot",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Streamlines incident capture, triage, and governance.",
+      "industry": "Renewables & Clean Fuels",
+      "offering": "Data & BI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/hydrogen-safety-monitoring-%26-governance-copilot"
+    },
+    {
+      "title": "Incident Intelligence Copilot - From incident reporting to insight-driven prevention",
+      "slug": "incident-intelligence-copilot-from-incident-reporting-to-insight-driven-prevention",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Classifies incidents and coordinates responses to prevent future risks.",
+      "industry": "Cross-industry",
+      "offering": "Operations & Support Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/incident-intelligence-copilot-from-incident-reporting-to-insight%E2%80%91driven-prevention"
+    },
+    {
+      "title": "Insurance NPS Recovery Guidance Agent – AI-Driven NPS Improvement",
+      "slug": "insurance-nps-recovery-guidance-agent-ai-driven-nps-improvement",
+      "type": "Guidance Agent",
+      "kpi": "NPS Improvement",
+      "summary": "Intervenes in real time before dissatisfaction hardens.",
+      "industry": "Insurance",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/insurance-nps-recovery-guidance-agent-%E2%80%93-ai-driven-nps-improvement"
+    },
+    {
+      "title": "Insurance Reporting Guidance Agent – AI-Driven Timely Reporting Assurance",
+      "slug": "insurance-reporting-guidance-agent-ai-driven-timely-reporting-assurance",
+      "type": "Guidance Agent",
+      "kpi": "Timely Reporting Assurance",
+      "summary": "Flags reporting risks before period close.",
+      "industry": "Insurance",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/insurance-reporting-guidance-agent-%E2%80%93-ai-driven-timely-reporting-assurance"
+    },
+    {
+      "title": "Integrate Tago with Zendesk",
+      "slug": "integrate-tago-with-zendesk",
+      "type": "Integration",
+      "kpi": "",
+      "summary": "Opens Zendesk tickets when a sensor exceeds a temperature threshold.",
+      "industry": "Cross-industry",
+      "offering": "Integration Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/integrate-tago-with-zendesk"
+    },
+    {
+      "title": "Integrate Zendesk with Microsoft Teams",
+      "slug": "integrate-zendesk-with-microsoft-teams",
+      "type": "Integration",
+      "kpi": "",
+      "summary": "Posts Zendesk support tickets into Microsoft Teams.",
+      "industry": "Cross-industry",
+      "offering": "Integration Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/integrate-zendesk-with-microsoft-teams"
+    },
+    {
+      "title": "Integrity CRM-Plumsail Documents Integration in Power Automate",
+      "slug": "integrity-crm-plumsail-documents-integration-in-power-automate",
+      "type": "Integration",
+      "kpi": "",
+      "summary": "Generates Office or PDF documents from CRM project data.",
+      "industry": "Cross-industry",
+      "offering": "Integration Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/integrity-crm-plumsail-documents-integration-in-power-automate"
+    },
+    {
+      "title": "Inventory Turnover Guidance Agent – AI-Driven Inventory Turnover Ratio Improvement",
+      "slug": "inventory-turnover-guidance-agent-ai-driven-inventory-turnover-ratio-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Inventory Turnover Ratio Improvement",
+      "summary": "Prompts earlier action before stock ages.",
+      "industry": "Retail",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/inventory-turnover-guidance-agent-%E2%80%93-ai-driven-inventory-turnover-ratio-improvement"
+    },
+    {
+      "title": "JSON-based Adaptive Cards in Copilot Studio",
+      "slug": "json-based-adaptive-cards-in-copilot-studio",
+      "type": "How-to & Accelerator",
+      "kpi": "",
+      "summary": "Builds adaptive cards usable in Teams and Outlook.",
+      "industry": "Cross-industry",
+      "offering": "AI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/json-based-adaptive-cards-in-copilot-studio"
+    },
+    {
+      "title": "Labeling Accuracy Guidance Agent – AI-Driven Labeling Accuracy Assurance",
+      "slug": "labeling-accuracy-guidance-agent-ai-driven-labeling-accuracy-assurance",
+      "type": "Guidance Agent",
+      "kpi": "Labeling Accuracy Assurance",
+      "summary": "Flags mismatches before labels are approved or printed.",
+      "industry": "Retail",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/labeling-accuracy-guidance-agent-%E2%80%93-ai-driven-labeling-accuracy-assurance"
+    },
+    {
+      "title": "Labor Productivity Guidance Agent – AI-Driven Labor Productivity Improvement",
+      "slug": "labor-productivity-guidance-agent-ai-driven-labor-productivity-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Labor Productivity Improvement",
+      "summary": "Redirects effort before it is wasted.",
+      "industry": "Construction",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/labor-productivity-guidance-agent-%E2%80%93-ai-driven-labor-productivity-improvement"
+    },
+    {
+      "title": "Logistics Cost Guidance Agent – AI-Driven Cost per Shipment Minimization",
+      "slug": "logistics-cost-guidance-agent-ai-driven-cost-per-shipment-minimization",
+      "type": "Guidance Agent",
+      "kpi": "Cost per Shipment Minimization",
+      "summary": "Enforces routing and consolidation while shipments are flexible.",
+      "industry": "Logistics",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/logistics-cost-guidance-agent-%E2%80%93-ai-driven-cost-per-shipment-minimization"
+    },
+    {
+      "title": "LTI safety Execution Guidance Agent – AI-Driven Lost-Time Injury Frequency Rate Strengthening",
+      "slug": "lti-safety-execution-guidance-agent-ai-driven-lost-time-injury-frequency-rate-strengthenin",
+      "type": "Guidance Agent",
+      "kpi": "Lost-Time Injury Frequency Rate Strengthening",
+      "summary": "Intervenes early to lower lost-time injury frequency.",
+      "industry": "Mining",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/safety-execution-guidance-agent-%E2%80%93-ai-driven-lost-time-injury-frequency-rate-strengthening"
+    },
+    {
+      "title": "Maintenance Cost Guidance Agent – AI-Driven Maintenance Cost Ratio Minimization",
+      "slug": "maintenance-cost-guidance-agent-ai-driven-maintenance-cost-ratio-minimization",
+      "type": "Guidance Agent",
+      "kpi": "Maintenance Cost Ratio Minimization",
+      "summary": "Protects assets early to avoid costly structural repairs.",
+      "industry": "Mining",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/maintenance-cost-guidance-agent-%E2%80%93-ai-driven-maintenance-cost-ratio-minimization"
+    },
+    {
+      "title": "Maintenance Cost Ratio Guidance Agent – AI-Driven Maintenance Cost Ratio Reduction",
+      "slug": "maintenance-cost-ratio-guidance-agent-ai-driven-maintenance-cost-ratio-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Maintenance Cost Ratio Reduction",
+      "summary": "Prevents rework before it locks in.",
+      "industry": "Utilities",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/maintenance-cost-ratio-guidance-agent-%E2%80%93-ai-driven-maintenance-cost-ratio-reduction"
+    },
+    {
+      "title": "Market Share Guidance Agent – AI-Driven Market Share Strengthening",
+      "slug": "market-share-guidance-agent-ai-driven-market-share-strengthening",
+      "type": "Guidance Agent",
+      "kpi": "Market Share Strengthening",
+      "summary": "Enforces execution discipline at competitive moments.",
+      "industry": "Insurance",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/market-share-guidance-agent-%E2%80%93-ai-driven-market-share-strengthening"
+    },
+    {
+      "title": "Material Efficiency Guidance Agent – AI-Driven Material Waste Reduction",
+      "slug": "material-efficiency-guidance-agent-ai-driven-material-waste-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Material Waste Reduction",
+      "summary": "Intervenes before materials are irreversibly consumed.",
+      "industry": "Construction",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/material-efficiency-guidance-agent-%E2%80%93-ai-driven-material-waste-reduction"
+    },
+    {
+      "title": "Multi-agent orchestration in Microsoft Copilot Studio",
+      "slug": "multi-agent-orchestration-in-microsoft-copilot-studio",
+      "type": "How-to & Accelerator",
+      "kpi": "",
+      "summary": "Covers coordinating multiple agents, based on Build 2025 news.",
+      "industry": "Cross-industry",
+      "offering": "AI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/multi-agent-orchestration-in-microsoft-copilot-studio"
+    },
+    {
+      "title": "New Business Value Guidance Agent – AI-Driven Growth in New Business Value",
+      "slug": "new-business-value-guidance-agent-ai-driven-growth-in-new-business-value",
+      "type": "Guidance Agent",
+      "kpi": "Growth in New Business Value",
+      "summary": "Closes the gap between signal and response.",
+      "industry": "Insurance",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/new-business-value-guidance-agent-%E2%80%93-ai-driven-growth-in-new-business-value"
+    },
+    {
+      "title": "Non-Technical Loss Guidance Agent – AI-Driven Non-Technical Loss Reduction",
+      "slug": "non-technical-loss-guidance-agent-ai-driven-non-technical-loss-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Non-Technical Loss Reduction",
+      "summary": "Closes the gap between detection and recovery.",
+      "industry": "Utilities",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/non-technical-loss-guidance-agent-%E2%80%93-ai-driven-non-technical-loss-reduction"
+    },
+    {
+      "title": "NotifyMate – Automated Request Status Notifications with Microsoft Copilot Studio",
+      "slug": "notifymate-automated-request-status-notifications-with-microsoft-copilot-studio",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Sends request status updates to staff by chat and email.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/notifymate-%E2%80%93-automated-request-status-notifications-with-microsoft-copilot-studio"
+    },
+    {
+      "title": "OEE Guidance Agent – AI-Driven Overall Equipment Effectiveness Improvement",
+      "slug": "oee-guidance-agent-ai-driven-overall-equipment-effectiveness-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Overall Equipment Effectiveness Improvement",
+      "summary": "Corrects availability, speed, and quality losses live.",
+      "industry": "Manufacturing",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/oee-guidance-agent-%E2%80%93-ai-driven-overall-equipment-effectiveness-improvement"
+    },
+    {
+      "title": "OnboardMate – Intelligent Onboarding Copilot Agent",
+      "slug": "onboardmate-intelligent-onboarding-copilot-agent",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Automates the full employee onboarding process across Microsoft tools.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/onboardmate-%E2%80%93-intelligent-onboarding-copilot-agent"
+    },
+    {
+      "title": "Operations Efficiency Guidance Agent – AI-Driven Cost-to-Income Ratio Improvement",
+      "slug": "operations-efficiency-guidance-agent-ai-driven-cost-to-income-ratio-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Cost-to-Income Ratio Improvement",
+      "summary": "Removes execution friction at the source.",
+      "industry": "Banking",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/operations-efficiency-guidance-agent-%E2%80%93-ai-driven-cost-to-income-ratio-improvement"
+    },
+    {
+      "title": "Operator Knowledge Assistant, an AI-Driven Modern Knowledge Access",
+      "slug": "operator-knowledge-assistant-an-ai-driven-modern-knowledge-access",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Gives cited answers from SOPs and checklists.",
+      "industry": "Manufacturing",
+      "offering": "AI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/operator-knowledge-assistant%2C-an-ai%E2%80%91driven-modern-knowledge-access"
+    },
+    {
+      "title": "Optimizing PCF build for Power Platform Development",
+      "slug": "optimizing-pcf-build-for-power-platform-development",
+      "type": "How-to & Accelerator",
+      "kpi": "",
+      "summary": "Shows a build optimization technique for PCF components.",
+      "industry": "Cross-industry",
+      "offering": "DevOps & Release Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/optimizing-pcf-build-for-power-platform-development"
+    },
+    {
+      "title": "Ore Recovery Guidance Agent – AI-Driven Ore Recovery Rate Acceleration",
+      "slug": "ore-recovery-guidance-agent-ai-driven-ore-recovery-rate-acceleration",
+      "type": "Guidance Agent",
+      "kpi": "Ore Recovery Rate Acceleration",
+      "summary": "Adjusts extraction and blending to speed ore recovery.",
+      "industry": "Mining",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/ore-recovery-guidance-agent-%E2%80%93-ai-driven-ore-recovery-rate-acceleration"
+    },
+    {
+      "title": "Outlook MeetBuddy – Smart Meeting Scheduling Copilot Agent",
+      "slug": "outlook-meetbuddy-smart-meeting-scheduling-copilot-agent",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Automates meeting scheduling inside Outlook.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/outlook-meetbuddy-%E2%80%93-smart-meeting-scheduling-copilot-agent"
+    },
+    {
+      "title": "Patient Day Cost Guidance Agent – AI-Driven Cost per Patient Day Reduction",
+      "slug": "patient-day-cost-guidance-agent-ai-driven-cost-per-patient-day-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Cost per Patient Day Reduction",
+      "summary": "Corrects resource drift during care delivery.",
+      "industry": "Healthcare",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/patient-day-cost-guidance-agent-%E2%80%93-ai-driven-cost-per-patient-day-reduction"
+    },
+    {
+      "title": "Patient Experience Guidance Agent – AI-Driven HCAHPS Satisfaction Score Elevation",
+      "slug": "patient-experience-guidance-agent-ai-driven-hcahps-satisfaction-score-elevation",
+      "type": "Guidance Agent",
+      "kpi": "HCAHPS Satisfaction Score Elevation",
+      "summary": "Intervenes at care moments that shape patient sentiment.",
+      "industry": "Healthcare",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/patient-experience-guidance-agent-%E2%80%93-ai-driven-hcahps-satisfaction-score-elevation"
+    },
+    {
+      "title": "Patient Throughput Guidance Agent – AI-Driven Patient Throughput Boost",
+      "slug": "patient-throughput-guidance-agent-ai-driven-patient-throughput-boost",
+      "type": "Guidance Agent",
+      "kpi": "Patient Throughput Boost",
+      "summary": "Keeps intake, treatment, and discharge decisions in sequence.",
+      "industry": "Healthcare",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/patient-throughput-guidance-agent-%E2%80%93-ai-driven-patient-throughput-boost"
+    },
+    {
+      "title": "Permit Compliance Guidance Agent – AI-Driven Permit Compliance Improvement",
+      "slug": "permit-compliance-guidance-agent-ai-driven-permit-compliance-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Permit Compliance Improvement",
+      "summary": "Intervenes while work stays within approved limits.",
+      "industry": "Construction",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/permit-compliance-guidance-agent-%E2%80%93-ai-driven-permit-compliance-improvement"
+    },
+    {
+      "title": "Permit Compliance Guidance Agent – AI-Driven Permit Compliance Percentage Elevation",
+      "slug": "permit-compliance-guidance-agent-ai-driven-permit-compliance-percentage-elevation",
+      "type": "Guidance Agent",
+      "kpi": "Permit Compliance Percentage Elevation",
+      "summary": "Halts progression before permit violations occur.",
+      "industry": "Mining",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/compliance-guidance-agent-%E2%80%93-ai-driven-permit-compliance-percentage-elevation"
+    },
+    {
+      "title": "Pipeline Integrity Intelligence Dashboards Powered by ILI Data",
+      "slug": "pipeline-integrity-intelligence-dashboards-powered-by-ili-data",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Connects inspection findings with operational data for integrity decisions.",
+      "industry": "Oil & Gas",
+      "offering": "Data & BI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/pipeline-integrity-intelligence-dashboards-powered-by-ili-data"
+    },
+    {
+      "title": "Plant Availability Guidance Agent – AI-Driven Plant Availability Growth",
+      "slug": "plant-availability-guidance-agent-ai-driven-plant-availability-growth",
+      "type": "Guidance Agent",
+      "kpi": "Plant Availability Growth",
+      "summary": "Aligns maintenance and operations to protect plant uptime.",
+      "industry": "Mining",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/plant-availability-guidance-agent-%E2%80%93-ai-driven-plant-availability-growth"
+    },
+    {
+      "title": "Policy Evidence Guidance Agent – AI-Driven Evidence-Based Policy Percentage Increase",
+      "slug": "policy-evidence-guidance-agent-ai-driven-evidence-based-policy-percentage-increase",
+      "type": "Guidance Agent",
+      "kpi": "Evidence-Based Policy Percentage Increase",
+      "summary": "Puts evidence into live policy decisions.",
+      "industry": "Government",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/policy-evidence-guidance-agent-%E2%80%93-ai-driven-evidence-based-policy-percentage-increase"
+    },
+    {
+      "title": "Policy Retention Guidance Agent – AI-Driven Policy Retention Acceleration",
+      "slug": "policy-retention-guidance-agent-ai-driven-policy-retention-acceleration",
+      "type": "Guidance Agent",
+      "kpi": "Policy Retention Acceleration",
+      "summary": "Flags at-risk policies early.",
+      "industry": "Insurance",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/policy-retention-guidance-agent-%E2%80%93-ai-driven-policy-retention-acceleration"
+    },
+    {
+      "title": "Premium Growth Guidance Agent – AI-Driven Premium Growth Rate Boost",
+      "slug": "premium-growth-guidance-agent-ai-driven-premium-growth-rate-boost",
+      "type": "Guidance Agent",
+      "kpi": "Premium Growth Rate Boost",
+      "summary": "Surfaces underserved segments and mispriced covers during decisions.",
+      "industry": "Insurance",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/premium-growth-guidance-agent-%E2%80%93-ai-driven-premium-growth-rate-boost"
+    },
+    {
+      "title": "Pricing & Income Guidance Agent – AI-Driven Net Interest Income Growth",
+      "slug": "pricing-income-guidance-agent-ai-driven-net-interest-income-growth",
+      "type": "Guidance Agent",
+      "kpi": "Net Interest Income Growth",
+      "summary": "Closes the gap between market signals and pricing.",
+      "industry": "Banking",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/pricing-%26-income-guidance-agent-%E2%80%93-ai-driven-net-interest-income-growth"
+    },
+    {
+      "title": "Pricing & Income Guidance Agent – AI-Driven Time-to-Quote Improvement",
+      "slug": "pricing-income-guidance-agent-ai-driven-time-to-quote-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Time-to-Quote Improvement",
+      "summary": "Guides pricing and referral decisions as quotes form.",
+      "industry": "Insurance",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/pricing-%26-income-guidance-agent-%E2%80%93-ai-driven-time-to-quote-improvement"
+    },
+    {
+      "title": "Privacy Compliance Guidance Agent – AI-Driven Data Privacy Compliance Score Streamlining",
+      "slug": "privacy-compliance-guidance-agent-ai-driven-data-privacy-compliance-score-streamlining",
+      "type": "Guidance Agent",
+      "kpi": "Data Privacy Compliance Score Streamlining",
+      "summary": "Intervenes while choices remain reversible.",
+      "industry": "Retail",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/privacy-compliance-guidance-agent-%E2%80%93-ai-driven-data-privacy-compliance-score-streamlining"
+    },
+    {
+      "title": "Production Volume Guidance Agent – AI-Driven Production Volume Boost",
+      "slug": "production-volume-guidance-agent-ai-driven-production-volume-boost",
+      "type": "Guidance Agent",
+      "kpi": "Production Volume Boost",
+      "summary": "Adjusts plans in real time as shift conditions change.",
+      "industry": "Manufacturing",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/production-volume-guidance-agent-%E2%80%93-ai-driven-production-volume-boost"
+    },
+    {
+      "title": "Production Volume Guidance Agent – AI-Driven Production Volume Increase",
+      "slug": "production-volume-guidance-agent-ai-driven-production-volume-increase",
+      "type": "Guidance Agent",
+      "kpi": "Production Volume Increase",
+      "summary": "Acts on small deviations before shortfalls build.",
+      "industry": "Oil & Gas",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/production-volume-guidance-agent-%E2%80%93-ai-driven-production-volume-increase"
+    },
+    {
+      "title": "Project Margin Protection Guidance Agent – AI-Driven Project Margin Boost",
+      "slug": "project-margin-protection-guidance-agent-ai-driven-project-margin-boost",
+      "type": "Guidance Agent",
+      "kpi": "Project Margin Boost",
+      "summary": "Intervenes while trade-offs can still be reversed.",
+      "industry": "Construction",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/project-margin-protection-guidance-agent-%E2%80%93-ai-driven-project-margin-boost"
+    },
+    {
+      "title": "Public Safety Guidance Agent – AI-Driven Public Safety Outcomes Improvement",
+      "slug": "public-safety-guidance-agent-ai-driven-public-safety-outcomes-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Public Safety Outcomes Improvement",
+      "summary": "Speeds coordinated response while options remain open.",
+      "industry": "Government",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/public-safety-guidance-agent-%E2%80%93-ai-driven-public-safety-outcomes-improvement"
+    },
+    {
+      "title": "Quality Inspection Guidance Agent – AI-Driven Inspection Pass Rate Assurance",
+      "slug": "quality-inspection-guidance-agent-ai-driven-inspection-pass-rate-assurance",
+      "type": "Guidance Agent",
+      "kpi": "Inspection Pass Rate Assurance",
+      "summary": "Corrects process variation to protect first-pass yield.",
+      "industry": "Construction",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/quality-inspection-guidance-agent-%E2%80%93-ai-driven-inspection-pass-rate-assurance"
+    },
+    {
+      "title": "RAG Conversational chat with Azure AI Search & Python",
+      "slug": "rag-conversational-chat-with-azure-ai-search-python",
+      "type": "How-to & Accelerator",
+      "kpi": "",
+      "summary": "Chat over internal documents using retrieval-augmented generation.",
+      "industry": "Cross-industry",
+      "offering": "AI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/rag-conversational-chat-with-azure-ai-search-%26-python"
+    },
+    {
+      "title": "Recovery Optimization Guidance Agent – AI-Driven Recovery Factor Improvement",
+      "slug": "recovery-optimization-guidance-agent-ai-driven-recovery-factor-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Recovery Factor Improvement",
+      "summary": "Enforces timely action at decision points.",
+      "industry": "Oil & Gas",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/recovery-optimization-guidance-agent-%E2%80%93-ai-driven-recovery-factor-improvement"
+    },
+    {
+      "title": "Regulatory Compliance Guidance Agent – AI-Driven Regulatory Compliance Score Enhancement",
+      "slug": "regulatory-compliance-guidance-agent-ai-driven-regulatory-compliance-score-enhancement",
+      "type": "Guidance Agent",
+      "kpi": "Regulatory Compliance Score Enhancement",
+      "summary": "Closes obligations before they miss deadlines.",
+      "industry": "Utilities",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/regulatory-compliance-guidance-agent-%E2%80%93-ai-driven-regulatory-compliance-score-enhancement"
+    },
+    {
+      "title": "Rehabilitation Progress Guidance Agent – AI-Driven Rehabilitation Progress Percentage Enhancement",
+      "slug": "rehabilitation-progress-guidance-agent-ai-driven-rehabilitation-progress-percentage-enhanc",
+      "type": "Guidance Agent",
+      "kpi": "Rehabilitation Progress Percentage Enhancement",
+      "summary": "Prompts action during recovery windows to improve rehabilitation progress.",
+      "industry": "Mining",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/rehabilitation-progress-guidance-agent-%E2%80%93-ai-driven-rehabilitation-progress-percentage-enhancement"
+    },
+    {
+      "title": "Reinventing Business Workflows with Dynamics 365 and Power Platform Sidecar Apps",
+      "slug": "reinventing-business-workflows-with-dynamics-365-and-power-platform-sidecar-apps",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Moves SAP ECC workflows to sidecar apps on Dynamics 365.",
+      "industry": "Cross-industry",
+      "offering": "Cloud & Migration Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/-reinventing-business-workflows-with-dynamics-365-and-power-platform-sidecar-apps"
+    },
+    {
+      "title": "Reinventing Utility Billing with a Clean-Core, Sidecar Architecture",
+      "slug": "reinventing-utility-billing-with-a-clean-core-sidecar-architecture",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Replaces SAP IS-U billing with a parallel Dynamics 365 engine.",
+      "industry": "Utilities",
+      "offering": "Cloud & Migration Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/reinventing-utility-billing-with-a-clean%E2%80%91core%2C-sidecar-architecture"
+    },
+    {
+      "title": "Renewable Integration Guidance Agent – AI-Driven Renewable Integration Acceleration",
+      "slug": "renewable-integration-guidance-agent-ai-driven-renewable-integration-acceleration",
+      "type": "Guidance Agent",
+      "kpi": "Renewable Integration Acceleration",
+      "summary": "Closes gaps between forecast deviation and dispatch.",
+      "industry": "Utilities",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/renewable-integration-guidance-agent-%E2%80%93-ai-driven-renewable-integration-acceleration"
+    },
+    {
+      "title": "Repair Flow Guidance Agent – AI-Driven Mean Time to Repair (MTTR) Reduction",
+      "slug": "repair-flow-guidance-agent-ai-driven-mean-time-to-repair-mttr-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Mean Time to Repair (MTTR) Reduction",
+      "summary": "Surfaces blockages as soon as repairs stall.",
+      "industry": "Utilities",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/repair-flow-guidance-agent-%E2%80%93-ai-driven-mean-time-to-repair-(mttr)-reduction"
+    },
+    {
+      "title": "Reserve Accuracy Guidance Agent – AI-Driven Reserve Accuracy Transformation",
+      "slug": "reserve-accuracy-guidance-agent-ai-driven-reserve-accuracy-transformation",
+      "type": "Guidance Agent",
+      "kpi": "Reserve Accuracy Transformation",
+      "summary": "Acts on claims behavior shifts as they emerge.",
+      "industry": "Insurance",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/reserve-accuracy-guidance-agent-%E2%80%93-ai-driven-reserve-accuracy-transformation"
+    },
+    {
+      "title": "Resilience Guidance Agent – AI-Driven Operational Resilience Score Improvement",
+      "slug": "resilience-guidance-agent-ai-driven-operational-resilience-score-improvement",
+      "type": "Guidance Agent",
+      "kpi": "Operational Resilience Score Improvement",
+      "summary": "Activates predefined responses before disruptions take hold.",
+      "industry": "Mining",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/resilience-guidance-agent-%E2%80%93-ai-driven-operational-resilience-score-improvement"
+    },
+    {
+      "title": "Revenue Growth Guidance Agent – AI-Driven Revenue Growth Boost",
+      "slug": "revenue-growth-guidance-agent-ai-driven-revenue-growth-boost",
+      "type": "Guidance Agent",
+      "kpi": "Revenue Growth Boost",
+      "summary": "Closes timing gaps between demand signals and pricing.",
+      "industry": "Food & Beverage",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/revenue-growth-guidance-agent-%E2%80%93-ai-driven-revenue-growth-boost"
+    },
+    {
+      "title": "Revenue per Mile Guidance Agent – AI-Driven Revenue per Mile Increase",
+      "slug": "revenue-per-mile-guidance-agent-ai-driven-revenue-per-mile-increase",
+      "type": "Guidance Agent",
+      "kpi": "Revenue per Mile Increase",
+      "summary": "Enforces load and routing while capacity can move.",
+      "industry": "Logistics",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/revenue-per-mile-guidance-agent-%E2%80%93-ai-driven-revenue-per-mile-increase"
+    },
+    {
+      "title": "Revenue Productivity Guidance Agent – AI-Driven Revenue per Capita Maximization",
+      "slug": "revenue-productivity-guidance-agent-ai-driven-revenue-per-capita-maximization",
+      "type": "Guidance Agent",
+      "kpi": "Revenue per Capita Maximization",
+      "summary": "Redirects effort toward high-impact activity before capacity runs out.",
+      "industry": "Government",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/revenue-productivity-guidance-agent-%E2%80%93-ai-driven-revenue-per-capita-maximization"
+    },
+    {
+      "title": "Revenue Realization Guidance Agent – AI-Driven Revenue Realization Rate Maximization",
+      "slug": "revenue-realization-guidance-agent-ai-driven-revenue-realization-rate-maximization",
+      "type": "Guidance Agent",
+      "kpi": "Revenue Realization Rate Maximization",
+      "summary": "Closes exceptions before earned value goes uncollected.",
+      "industry": "Utilities",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/revenue-realization-guidance-agent-%E2%80%93-ai-driven-revenue-realization-rate-maximization"
+    },
+    {
+      "title": "Rework Prevention Guidance Agent – AI-Driven Rework Cost Minimization",
+      "slug": "rework-prevention-guidance-agent-ai-driven-rework-cost-minimization",
+      "type": "Guidance Agent",
+      "kpi": "Rework Cost Minimization",
+      "summary": "Intervenes before work hardens, avoiding costly rework.",
+      "industry": "Construction",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/rework-prevention-guidance-agent-%E2%80%93-ai-driven-rework-cost-minimization"
+    },
+    {
+      "title": "Risk Mitigation Guidance Agent – AI-Driven Risk Mitigation Transformation",
+      "slug": "risk-mitigation-guidance-agent-ai-driven-risk-mitigation-transformation",
+      "type": "Guidance Agent",
+      "kpi": "Risk Mitigation Transformation",
+      "summary": "Acts while choices are open and reversible.",
+      "industry": "Construction",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/risk-mitigation-guidance-agent-%E2%80%93-ai-driven-risk-mitigation-transformation"
+    },
+    {
+      "title": "SAF Carbon Intensity Advisor: AI-Driven Carbon Scoring & Compliance Insight",
+      "slug": "saf-carbon-intensity-advisor-ai-driven-carbon-scoring-compliance-insight",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Calculates batch carbon intensity and flags compliance risks.",
+      "industry": "Renewables & Clean Fuels",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/saf-carbon-intensity-advisor%3A-ai%E2%80%91driven-carbon-scoring-%26-compliance-insight"
+    },
+    {
+      "title": "Safety Compliance Guidance Agent – AI-Driven TRIR Strengthening",
+      "slug": "safety-compliance-guidance-agent-ai-driven-trir-strengthening",
+      "type": "Guidance Agent",
+      "kpi": "TRIR Strengthening",
+      "summary": "Corrects unsafe conditions while work is underway.",
+      "industry": "Construction",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/safety-compliance-guidance-agent-%E2%80%93-ai-driven-trir-strengthening"
+    },
+    {
+      "title": "Safety Execution Guidance Agent – AI-Driven Safety Incident Frequency Minimization",
+      "slug": "safety-execution-guidance-agent-ai-driven-safety-incident-frequency-minimization",
+      "type": "Guidance Agent",
+      "kpi": "Safety Incident Frequency Minimization",
+      "summary": "Spots early risk drift to reduce safety incidents.",
+      "industry": "Mining",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/safety-execution-guidance-agent-%E2%80%93-ai-driven-safety-incident-frequency-minimization"
+    },
+    {
+      "title": "Safety Execution Guidance Agent – AI-Driven Safety Incident Rate Minimization",
+      "slug": "safety-execution-guidance-agent-ai-driven-safety-incident-rate-minimization",
+      "type": "Guidance Agent",
+      "kpi": "Safety Incident Rate Minimization",
+      "summary": "Intervenes at the first sign of converging risk.",
+      "industry": "Logistics",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/safety-execution-guidance-agent-%E2%80%93-ai-driven-safety-incident-rate-minimization"
+    },
+    {
+      "title": "Safety Execution Guidance Agent – AI-Driven Safety Incident Rate Reduction",
+      "slug": "safety-execution-guidance-agent-ai-driven-safety-incident-rate-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Safety Incident Rate Reduction",
+      "summary": "Supports judgment when conditions change.",
+      "industry": "Utilities",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/safety-execution-guidance-agent-%E2%80%93-ai-driven-safety-incident-rate-reduction"
+    },
+    {
+      "title": "Safety Surveillance Guidance Agent – AI-Driven Adverse Event Rate Reduction",
+      "slug": "safety-surveillance-guidance-agent-ai-driven-adverse-event-rate-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Adverse Event Rate Reduction",
+      "summary": "Escalates risk signals while still reversible.",
+      "industry": "Healthcare",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/safety-surveillance-guidance-agent-%E2%80%93-ai-driven-adverse-event-rate-reduction"
+    },
+    {
+      "title": "Same-Store Growth Guidance Agent – AI-Driven Sales from Existing Stores Boost",
+      "slug": "same-store-growth-guidance-agent-ai-driven-sales-from-existing-stores-boost",
+      "type": "Guidance Agent",
+      "kpi": "Sales from Existing Stores Boost",
+      "summary": "Directs floor execution while shoppers decide.",
+      "industry": "Retail",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/same-store-growth-guidance-agent-%E2%80%93-ai-driven-sales-from-existing-stores-boost"
+    },
+    {
+      "title": "SAP-Salesforce Integration in Power Automate",
+      "slug": "sap-salesforce-integration-in-power-automate",
+      "type": "Integration",
+      "kpi": "",
+      "summary": "Syncs customers and creates SAP orders from new Salesforce opportunities.",
+      "industry": "Cross-industry",
+      "offering": "Integration Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/sap-salesforce-integration-in-power-automate"
+    },
+    {
+      "title": "Schedule Adherence Guidance Agent – AI-Driven Project Delay Minimization",
+      "slug": "schedule-adherence-guidance-agent-ai-driven-project-delay-minimization",
+      "type": "Guidance Agent",
+      "kpi": "Project Delay Minimization",
+      "summary": "Corrects schedule drift while there is still time.",
+      "industry": "Construction",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/schedule-adherence-guidance-agent-%E2%80%93-ai-driven-project-delay-minimization"
+    },
+    {
+      "title": "Scrap Reduction Guidance Agent – AI-Driven Scrap and Material Waste Rate Reduction",
+      "slug": "scrap-reduction-guidance-agent-ai-driven-scrap-and-material-waste-rate-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Scrap and Material Waste Rate Reduction",
+      "summary": "Catches drift before it becomes material loss.",
+      "industry": "Manufacturing",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/scrap-reduction-guidance-agent-%E2%80%93-ai-driven-scrap-and-material-waste-rate-reduction"
+    },
+    {
+      "title": "Serverless GenAI assistant with LangChain",
+      "slug": "serverless-genai-assistant-with-langchain",
+      "type": "How-to & Accelerator",
+      "kpi": "",
+      "summary": "Scalable chatbot built with LangChain.js and Azure services.",
+      "industry": "Cross-industry",
+      "offering": "AI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/serverless-genai-assistant-with-langchain"
+    },
+    {
+      "title": "Service Cost Optimization Guidance Agent – AI-Driven Cost per Service Delivered Reduction",
+      "slug": "service-cost-optimization-guidance-agent-ai-driven-cost-per-service-delivered-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Cost per Service Delivered Reduction",
+      "summary": "Resolves issues decisively before effort multiplies.",
+      "industry": "Government",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/service-cost-optimization-guidance-agent-%E2%80%93-ai-driven-cost-per-service-delivered-reduction"
+    },
+    {
+      "title": "Service Restoration Guidance Agent – AI-Driven Service Quality Indices (SAIDI/SAIFI) Improvement",
+      "slug": "service-restoration-guidance-agent-ai-driven-service-quality-indices-saidi-saifi-improveme",
+      "type": "Guidance Agent",
+      "kpi": "Service Quality Indices (SAIDI/SAIFI) Improvement",
+      "summary": "Enforces earlier escalation during outage response.",
+      "industry": "Utilities",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/service-restoration-guidance-agent-%E2%80%93-ai-driven-service-quality-indices-(saidi%2Fsaifi)-improvement"
+    },
+    {
+      "title": "SharePoint Search Genie – Smart Document & Record Search with Microsoft Copilot Studio",
+      "slug": "sharepoint-search-genie-smart-document-record-search-with-microsoft-copilot-studio",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Lets employees find documents and list items through chat.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/sharepoint-search-genie-%E2%80%93-smart-document-%26-record-search-with-microsoft-copilot-studio"
+    },
+    {
+      "title": "Shift Safety Incident Agent – AI-Driven Safety Incident Frequency Reduction",
+      "slug": "shift-safety-incident-agent-ai-driven-safety-incident-frequency-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Safety Incident Frequency Reduction",
+      "summary": "Reinforces checks before work proceeds.",
+      "industry": "Manufacturing",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/shift-safety-incident-agent-%E2%80%93-ai-driven-safety-incident-frequency-reduction"
+    },
+    {
+      "title": "Smart Feedstock Quality & Sustainability Evaluation",
+      "slug": "smart-feedstock-quality-sustainability-evaluation",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Rapidly scores feedstock quality and sustainability.",
+      "industry": "Renewables & Clean Fuels",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/smart-feedstock-quality-%26-sustainability-evaluation"
+    },
+    {
+      "title": "Streamlined Field Operations with the Technician Work Companion",
+      "slug": "streamlined-field-operations-with-the-technician-work-companion",
+      "type": "Industry Solution",
+      "kpi": "",
+      "summary": "Mobile app for technicians to view tasks and log work.",
+      "industry": "Utilities",
+      "offering": "Product & Custom Software Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/streamlined-field-operations-with-the-technician-work-companion"
+    },
+    {
+      "title": "Streamlining Business Travel Requests with Copilot Automation",
+      "slug": "streamlining-business-travel-requests-with-copilot-automation",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Streamlines business travel request handling.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/streamlining-business-travel-requests-with-copilot-automation-"
+    },
+    {
+      "title": "Streamlining Document Searches with Copilot Automation",
+      "slug": "streamlining-document-searches-with-copilot-automation",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Copilot delivers answers so users skip manual searching.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/streamlining-document-searches-with-copilot-automation-"
+    },
+    {
+      "title": "Streamlining Expense Reimbursements with Copilot Automation",
+      "slug": "streamlining-expense-reimbursements-with-copilot-automation",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Streamlines expense reimbursement requests.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/streamlining-expense-reimbursements-with-copilot-automation-"
+    },
+    {
+      "title": "Streamlining HR Policy Access with Copilot Automation",
+      "slug": "streamlining-hr-policy-access-with-copilot-automation",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Makes HR policies easier for employees to access.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/streamlining-hr-policy-access-with-copilot-automation"
+    },
+    {
+      "title": "Streamlining IT & Procurement Asset Operations with Copilot Automation",
+      "slug": "streamlining-it-procurement-asset-operations-with-copilot-automation",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Streamlines IT and procurement asset workflows.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/streamlining-it-%26-procurement--asset-operations-with-copilot-automation-"
+    },
+    {
+      "title": "Streamlining IT Support with Copilot Automation",
+      "slug": "streamlining-it-support-with-copilot-automation",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Streamlines IT support requests.",
+      "industry": "Cross-industry",
+      "offering": "Operations & Support Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/streamlining-it-support-with-copilot-automation"
+    },
+    {
+      "title": "Streamlining Timesheet Management with Copilot Automation",
+      "slug": "streamlining-timesheet-management-with-copilot-automation",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Streamlines timesheet entry and management.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/streamlining-timesheet-management-with-copilot-automation-"
+    },
+    {
+      "title": "Streamlining Visitor Management with Copilot Automation",
+      "slug": "streamlining-visitor-management-with-copilot-automation",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Streamlines visitor check-in and management workflows.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/streamlining-visitor-management-with-copilot-automation-"
+    },
+    {
+      "title": "Supply Availability Guidance Agent – AI-Driven Stockout Rate Prevention",
+      "slug": "supply-availability-guidance-agent-ai-driven-stockout-rate-prevention",
+      "type": "Guidance Agent",
+      "kpi": "Stockout Rate Prevention",
+      "summary": "Flags demand risk while inventory is still adjustable.",
+      "industry": "Retail",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/supply-availability-guidance-agent-%E2%80%93-ai-driven-stockout-rate-prevention"
+    },
+    {
+      "title": "Supply Chain Resilience Guidance Agent – AI-Driven Supply Chain Resilience Strengthening",
+      "slug": "supply-chain-resilience-guidance-agent-ai-driven-supply-chain-resilience-strengthening",
+      "type": "Guidance Agent",
+      "kpi": "Supply Chain Resilience Strengthening",
+      "summary": "Coordinates action while disruption is containable.",
+      "industry": "Manufacturing",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/supply-chain-resilience-guidance-agent-%E2%80%93-ai-driven-supply-chain-resilience-strengthening"
+    },
+    {
+      "title": "Sustainability Reporting Completeness Guidance Agent – AI-Driven Sustainability Reporting Completeness Assurance",
+      "slug": "sustainability-reporting-completeness-guidance-agent-ai-driven-sustainability-reporting-co",
+      "type": "Guidance Agent",
+      "kpi": "Sustainability Reporting Completeness Assurance",
+      "summary": "Surfaces reporting gaps while coordination is still possible.",
+      "industry": "Retail",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/sustainability-reporting-completeness-guidance-agent-%E2%80%93-ai-driven-sustainability-reporting-completeness-assurance"
+    },
+    {
+      "title": "System Loss Guidance Agent – AI-Driven System Losses Reduction",
+      "slug": "system-loss-guidance-agent-ai-driven-system-losses-reduction",
+      "type": "Guidance Agent",
+      "kpi": "System Losses Reduction",
+      "summary": "Keeps loss-resolution work moving after detection.",
+      "industry": "Utilities",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/system-loss-guidance-agent-%E2%80%93-ai-driven-system-losses-reduction"
+    },
+    {
+      "title": "Tailings Management Guidance Agent – AI-Driven Tailings Management Score Assurance",
+      "slug": "tailings-management-guidance-agent-ai-driven-tailings-management-score-assurance",
+      "type": "Guidance Agent",
+      "kpi": "Tailings Management Score Assurance",
+      "summary": "Clarifies ownership before tailings deviations become unrecoverable.",
+      "industry": "Mining",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/tailings-management-guidance-agent-%E2%80%93-ai-driven-tailings-management-score-assurance"
+    },
+    {
+      "title": "Task Buddy – Conversational Task Management with Microsoft Copilot Studio",
+      "slug": "task-buddy-conversational-task-management-with-microsoft-copilot-studio",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Creates meetings and Planner tasks through chat.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/task-buddy-%E2%80%93-conversational-task-management-with-microsoft-copilot-studio"
+    },
+    {
+      "title": "Tax Collection Guidance Agent – AI-Driven Tax Collection Rate Increase",
+      "slug": "tax-collection-guidance-agent-ai-driven-tax-collection-rate-increase",
+      "type": "Guidance Agent",
+      "kpi": "Tax Collection Rate Increase",
+      "summary": "Moves recovery decisions earlier to avoid aging accounts.",
+      "industry": "Government",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/tax-collection-guidance-agent-%E2%80%93-ai-driven-tax-collection-rate-increase"
+    },
+    {
+      "title": "Teams Messenger – Instant Notifications Made Simple",
+      "slug": "teams-messenger-instant-notifications-made-simple",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Automates Microsoft Teams messages using Copilot Studio and Power Automate.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/teams-messenger-%E2%80%93-instant-notifications-made-simple"
+    },
+    {
+      "title": "TrainingMate – Smart Training Management with Microsoft Copilot Studio",
+      "slug": "trainingmate-smart-training-management-with-microsoft-copilot-studio",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Manages training enrollment, completions, and expiring certifications.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/trainingmate-%E2%80%93-smart-training-management-with-microsoft-copilot-studio"
+    },
+    {
+      "title": "Transforming Leave Management with GPT-Powered Copilot Automation",
+      "slug": "transforming-leave-management-with-gpt-powered-copilot-automation",
+      "type": "Copilot Agent",
+      "kpi": "",
+      "summary": "Modernizes leave management with GPT-powered automation.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/transforming-leave-management-with-gpt-powered-copilot-automation-"
+    },
+    {
+      "title": "Transparency Guidance Agent – AI-Driven Transparency Score Strengthening",
+      "slug": "transparency-guidance-agent-ai-driven-transparency-score-strengthening",
+      "type": "Guidance Agent",
+      "kpi": "Transparency Score Strengthening",
+      "summary": "Requires documented rationale during decisions.",
+      "industry": "Government",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/transparency-guidance-agent-%E2%80%93-ai-driven-transparency-score-strengthening"
+    },
+    {
+      "title": "Trend Response Guidance Agent – AI-Driven Trend Response Time Reduction",
+      "slug": "trend-response-guidance-agent-ai-driven-trend-response-time-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Trend Response Time Reduction",
+      "summary": "Brings action forward while trends are manageable.",
+      "industry": "Retail",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/trend-response-guidance-agent-%E2%80%93-ai-driven-trend-response-time-reduction"
+    },
+    {
+      "title": "TRIR Readiness Guidance Agent – AI-Driven TRIR Strengthening",
+      "slug": "trir-readiness-guidance-agent-ai-driven-trir-strengthening",
+      "type": "Guidance Agent",
+      "kpi": "TRIR Strengthening",
+      "summary": "Enforces readiness checks before high-risk work.",
+      "industry": "Oil & Gas",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/trir-readiness-guidance-agent-%E2%80%93-ai-driven-trir-strengthening"
+    },
+    {
+      "title": "Underwriting Cost Guidance Agent – AI-Driven Underwriting Cost per Policy Reduction",
+      "slug": "underwriting-cost-guidance-agent-ai-driven-underwriting-cost-per-policy-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Underwriting Cost per Policy Reduction",
+      "summary": "Applies effort only when intent is clear.",
+      "industry": "Insurance",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/underwriting-cost-guidance-agent-%E2%80%93-ai-driven-underwriting-cost-per-policy-reduction"
+    },
+    {
+      "title": "Upstream Cost Control Agent – AI-Driven Operating Cost per Barrel Reduction",
+      "slug": "upstream-cost-control-agent-ai-driven-operating-cost-per-barrel-reduction",
+      "type": "Guidance Agent",
+      "kpi": "Operating Cost per Barrel Reduction",
+      "summary": "Enforces cost decisions before losses compound.",
+      "industry": "Oil & Gas",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/upstream-cost-control-agent-%E2%80%93-ai-driven-operating-cost-per-barrel-reduction"
+    },
+    {
+      "title": "Using DAX Studio for optimizing inefficient DAX (Data Analysis Expressions) in Power BI Reports",
+      "slug": "using-dax-studio-for-optimizing-inefficient-dax-data-analysis-expressions-in-power-bi-repo",
+      "type": "How-to & Accelerator",
+      "kpi": "",
+      "summary": "Finds DAX bottlenecks slowing Power BI reports.",
+      "industry": "Cross-industry",
+      "offering": "Data & BI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/optimizing-inefficient-dax"
+    },
+    {
+      "title": "Using Performance Analyzer for Power BI Reports",
+      "slug": "using-performance-analyzer-for-power-bi-reports",
+      "type": "How-to & Accelerator",
+      "kpi": "",
+      "summary": "Pinpoints report components causing slow Power BI loading.",
+      "industry": "Cross-industry",
+      "offering": "Data & BI Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/using-performance-analyzer-for-power-bi-reports"
+    },
+    {
+      "title": "Workforce Productivity Guidance Agent – AI-Driven Staff Productivity Boost",
+      "slug": "workforce-productivity-guidance-agent-ai-driven-staff-productivity-boost",
+      "type": "Guidance Agent",
+      "kpi": "Staff Productivity Boost",
+      "summary": "Removes ambiguity before it causes lost output.",
+      "industry": "Cross-industry",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/workforce-productivity-guidance-agent-%E2%80%93-ai-driven-staff-productivity-boost"
+    },
+    {
+      "title": "X (Twitter)-Microsoft Outlook Integration for the Sentiment Analysis",
+      "slug": "x-twitter-microsoft-outlook-integration-for-the-sentiment-analysis",
+      "type": "Integration",
+      "kpi": "",
+      "summary": "Emails alerts when negative X posts are detected.",
+      "industry": "Cross-industry",
+      "offering": "Integration Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/x-(twitter)-microsoft-outlook-integration-for-the-sentiment-analysis"
+    },
+    {
+      "title": "X (Twitter)-Microsoft Teams Integration for the hashtags",
+      "slug": "x-twitter-microsoft-teams-integration-for-the-hashtags",
+      "type": "Integration",
+      "kpi": "",
+      "summary": "Posts hashtag-matched X posts to a Teams channel.",
+      "industry": "Cross-industry",
+      "offering": "Integration Optimization",
+      "source_url": "https://www.acclerotech.com/solutions/x-(twitter)-microsoft-teams-integration-for-the-hashtags"
+    }
+  ],
+  "blog": [
+    {
+      "title": "Product & Custom Software Optimization: From Workflow to Maintainable Software",
+      "slug": "product-custom-software-optimization-from-workflow-to-maintainable-software",
+      "date": "2026-11-01",
+      "summary": "Building custom software around one user's real workflow and planning ownership beyond launch.",
+      "offering": "Product & Custom Software Optimization",
+      "source_url": "https://www.acclerotech.com/post/product-custom-software-optimization-from-workflow-to-maintainable-software"
+    },
+    {
+      "title": "Accelerating Workflow Optimization Across Business Functions",
+      "slug": "accelerating-workflow-optimization-across-business-functions",
+      "date": "2026-11-01",
+      "summary": "How small gaps, like a missing receipt or an unowned ticket, stall internal work, and how to simplify those workflows.",
+      "offering": "Business Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/post/accelerating-workflow-optimization-across-business-functions"
+    },
+    {
+      "title": "Accelerating Talent Optimization Across Engineering Teams",
+      "slug": "accelerating-talent-optimization-across-engineering-teams",
+      "date": "2026-11-01",
+      "summary": "Why adding headcount rarely fixes slipping delivery, and how sorting out context and ownership comes first.",
+      "offering": "Engineering Talent Optimization",
+      "source_url": "https://www.acclerotech.com/post/accelerating-talent-optimization-across-engineering-teams"
+    },
+    {
+      "title": "Accelerating Security & Compliance Optimization Across Everyday Workflows",
+      "slug": "accelerating-security-compliance-optimization-across-everyday-workflows",
+      "date": "2026-11-01",
+      "summary": "Moving controls out of policy documents and into daily workflows, each with a named owner.",
+      "offering": "Security & Compliance Optimization",
+      "source_url": "https://www.acclerotech.com/post/accelerating-security-compliance-optimization-across-everyday-workflows"
+    },
+    {
+      "title": "Accelerating Quality & Performance Optimization Across the Software Lifecycle",
+      "slug": "accelerating-quality-performance-optimization-across-the-software-lifecycle",
+      "date": "2026-11-01",
+      "summary": "Making the case that proof a system works matters more than simply running more tests.",
+      "offering": "Quality & Performance Optimization",
+      "source_url": "https://www.acclerotech.com/post/accelerating-quality-performance-optimization-across-the-software-lifecycle"
+    },
+    {
+      "title": "Accelerating Operations & Support Optimization Across Business Services",
+      "slug": "accelerating-operations-support-optimization-across-business-services",
+      "date": "2026-11-01",
+      "summary": "Closing incidents is not the same as solving the problems behind them.",
+      "offering": "Operations & Support Optimization",
+      "source_url": "https://www.acclerotech.com/post/accelerating-operations-support-optimization-across-business-services"
+    },
+    {
+      "title": "Accelerating Integration Optimization Across Enterprise Systems",
+      "slug": "accelerating-integration-optimization-across-enterprise-systems",
+      "date": "2026-11-01",
+      "summary": "Explains the difference between systems that are merely connected and ones that are truly integrated.",
+      "offering": "Integration Optimization",
+      "source_url": "https://www.acclerotech.com/post/accelerating-integration-optimization-across-enterprise-systems"
+    },
+    {
+      "title": "Accelerating DevOps & Release Optimization Across Every Platform",
+      "slug": "accelerating-devops-release-optimization-across-every-platform",
+      "date": "2026-11-01",
+      "summary": "Safe, repeatable releases across code and low-code, starting from an app that took weeks to ship.",
+      "offering": "DevOps & Release Optimization",
+      "source_url": "https://www.acclerotech.com/post/accelerating-devops-release-optimization-across-every-platform"
+    },
+    {
+      "title": "Accelerating Data & Business Intelligence Optimization Across Business Decisions",
+      "slug": "accelerating-data-business-intelligence-optimization-across-business-decisions",
+      "date": "2026-11-01",
+      "summary": "Argues for designing analytics around the decision to be made rather than the dashboard.",
+      "offering": "Data & BI Optimization",
+      "source_url": "https://www.acclerotech.com/post/accelerating-data-business-intelligence-optimization-across-business-decisions"
+    },
+    {
+      "title": "Accelerating Cloud & Migration Optimization Across the Enterprises",
+      "slug": "accelerating-cloud-migration-optimization-across-the-enterprises",
+      "date": "2026-11-01",
+      "summary": "Why migrations often move the workloads but leave the surrounding service behind.",
+      "offering": "Cloud & Migration Optimization",
+      "source_url": "https://www.acclerotech.com/post/accelerating-cloud-migration-optimization-across-the-enterprises"
+    },
+    {
+      "title": "Accelerating AI Optimization Across Business Workflows",
+      "slug": "accelerating-ai-optimization-across-business-workflows",
+      "date": "2026-11-01",
+      "summary": "Why successful AI pilots often leave day-to-day work unchanged, and how to close that gap.",
+      "offering": "AI Optimization",
+      "source_url": "https://www.acclerotech.com/post/accelerating-ai-optimization-across-business-workflows"
+    },
+    {
+      "title": "C2C V2: Connect-to-Collaborate Life Proof, Business Ready.",
+      "slug": "c2c-v2-connect-to-collaborate-life-proof-business-ready",
+      "date": "2026-10-12",
+      "summary": "Announces version 2 of C2C, which turns simple connections into business collaborations.",
+      "offering": "Product & Custom Software Optimization",
+      "source_url": "https://www.acclerotech.com/post/c2c-v2-connect-to-collaborate-life-proof-business-ready"
+    },
+    {
+      "title": "From Inbox to ISF: Why Filing Time Has Not Reduced in Customs Brokerage",
+      "slug": "from-inbox-to-isf-why-filing-time-has-not-reduced-in-customs-brokerage",
+      "date": "2026-09-01",
+      "summary": "More shipment data has not made ISF filing faster; judging completeness is the real bottleneck.",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/post/from-inbox-to-isf-why-filing-time-has-not-reduced-in-customs-brokerage"
+    },
+    {
+      "title": "Accelerating workflow optimization across Industries",
+      "slug": "accelerating-workflow-optimization-across-industries",
+      "date": "2026-08-15",
+      "summary": "A look across 12 industries at how work waits on a single document, claim or permit exception.",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/post/accelerating-workflow-optimization-across-industries"
+    },
+    {
+      "title": "Card2Contract: From Conversation to Contract",
+      "slug": "card2contract-from-conversation-to-contract",
+      "date": "2026-07-21",
+      "summary": "Introduces Card2Contract to help more sales conversations turn into signed contracts.",
+      "offering": "Product & Custom Software Optimization",
+      "source_url": "https://www.acclerotech.com/post/card2contract-from-conversation-to-contract"
+    },
+    {
+      "title": "The Last Mile: Why Patient Engagement Determines Whether Healthcare Systems Deliver Value",
+      "slug": "the-last-mile-why-patient-engagement-determines-whether-healthcare-systems-deliver-value",
+      "date": "2026-06-16",
+      "summary": "Healthcare interoperability pays off only when information drives patient action.",
+      "offering": "Industry Workflow Optimization",
+      "source_url": "https://www.acclerotech.com/post/the-last-mile-why-patient-engagement-determines-whether-healthcare-systems-deliver-value"
+    },
+    {
+      "title": "The Interoperability Illusion: Why Healthcare Data Access Is Not Reducing Cost",
+      "slug": "the-interoperability-illusion-why-healthcare-data-access-is-not-reducing-cost",
+      "date": "2026-06-16",
+      "summary": "Access to healthcare data alone does not cut cost unless it leads to immediate decisions.",
+      "offering": "Integration Optimization",
+      "source_url": "https://www.acclerotech.com/post/the-interoperability-illusion-why-healthcare-data-access-is-not-reducing-cost"
+    },
+    {
+      "title": "From Interoperability to Intelligence: Why Decision Time Has Not Reduced in Healthcare",
+      "slug": "from-interoperability-to-intelligence-why-decision-time-has-not-reduced-in-healthcare",
+      "date": "2026-06-16",
+      "summary": "Shifting from connected systems to ready-made decisions so clinicians don't assemble them by hand.",
+      "offering": "Data & BI Optimization",
+      "source_url": "https://www.acclerotech.com/post/from-interoperability-to-intelligence-why-decision-time-has-not-reduced-in-healthcare"
+    },
+    {
+      "title": "From APIs to Information: Rethinking Enterprise Intelligence in SAP Landscapes",
+      "slug": "from-apis-to-information-rethinking-enterprise-intelligence-in-sap-landscapes",
+      "date": "2026-06-01",
+      "summary": "Moving SAP landscapes from API dependency to information-driven architecture for AI and analytics.",
+      "offering": "Integration Optimization",
+      "source_url": "https://www.acclerotech.com/post/from-apis-to-information-rethinking-enterprise-intelligence-in-sap-landscapes"
+    },
+    {
+      "title": "When Credit Risk Is Locked in Too Late: How AI‑Driven Evidence Readiness Changes Credit Decisions",
+      "slug": "when-credit-risk-is-locked-in-too-late-how-ai-driven-evidence-readiness-changes-credit-decisions",
+      "date": "2026-03-31",
+      "summary": "Credit risk is often fixed long before default; AI-driven evidence readiness supports defensible decisions.",
+      "offering": "AI Optimization",
+      "source_url": "https://www.acclerotech.com/post/when-credit-risk-is-locked-in-too-late-how-ai-driven-evidence-readiness-changes-credit-decisions"
+    }
+  ]
+}
