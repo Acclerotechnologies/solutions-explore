@@ -1,0 +1,14 @@
+[
+  {"id": 1, "name": "Industry Workflow Optimization", "description": "Workflows specific to an industry or company, including those with customers, suppliers, partners and regulators."},
+  {"id": 2, "name": "Business Workflow Optimization", "description": "Common internal and external business workflows, automated so action keeps pace with information."},
+  {"id": 3, "name": "Engineering Talent Optimization", "description": "Deep-generalist engineers who join your team or deliver defined work packets."},
+  {"id": 4, "name": "AI Optimization", "description": "AI applied where it improves a defined workflow or task."},
+  {"id": 5, "name": "Cloud & Migration Optimization", "description": "Cloud foundations and controlled workload transitions."},
+  {"id": 6, "name": "Integration Optimization", "description": "Data and actions that move reliably across systems."},
+  {"id": 7, "name": "Product & Custom Software Optimization", "description": "Software built around clear user and workflow needs."},
+  {"id": 8, "name": "Data & BI Optimization", "description": "Reliable data and reporting for actionable insight."},
+  {"id": 9, "name": "DevOps & Release Optimization", "description": "Control over how changes flow into production."},
+  {"id": 10, "name": "Security & Compliance Optimization", "description": "Identity, access, protection and auditability."},
+  {"id": 11, "name": "Quality & Performance Optimization", "description": "Evidence that a system works and performs as intended."},
+  {"id": 12, "name": "Operations & Support Optimization", "description": "Run-state monitoring, support and ongoing improvement."}
+]

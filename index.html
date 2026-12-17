@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore | Acclero Technologies solutions and insights</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Search and filter Acclero Technologies AI solutions and blog posts by industry and offering.">
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #ffffff; --ink: #14171f; --muted: #5b6372; --line: #e2e5eb;
+    --accent: #1f5eff; --accent-soft: #e8efff; --kpi: #0b7a55; --kpi-soft: #e5f5ee;
+    --radius: 10px; --shadow: 0 1px 2px rgba(20,23,31,.06), 0 2px 8px rgba(20,23,31,.04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1218; --panel: #171b23; --ink: #e8ebf1; --muted: #9aa3b2; --line: #2a303b;
+      --accent: #7aa2ff; --accent-soft: #1d2840; --kpi: #5fd4a6; --kpi-soft: #15302a; --shadow: none; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); }
+  a { color: var(--accent); }
+  header { background: var(--panel); border-bottom: 1px solid var(--line); }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+  .top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 22px 0 6px; flex-wrap: wrap; }
+  h1 { font-size: 24px; margin: 0; letter-spacing: -.01em; }
+  .sub { color: var(--muted); margin: 2px 0 0; }
+  .src { color: var(--muted); font-size: 13px; }
+  nav.tabs { display: flex; gap: 4px; margin-top: 14px; }
+  nav.tabs button { border: 0; background: none; padding: 10px 14px; font: inherit; font-weight: 600; color: var(--muted);
+    border-bottom: 2px solid transparent; cursor: pointer; }
+  nav.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+  .count-pill { font-weight: 500; font-size: 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 99px; padding: 1px 8px; margin-left: 6px; }
+  main.wrap { padding-top: 20px; padding-bottom: 48px; }
+  .controls { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+  .controls.blog { grid-template-columns: 3fr 1fr; }
+  input[type=search], select { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); font: inherit; }
+  input[type=search]:focus, select:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  .offerings { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  .chip { border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 99px; padding: 5px 11px; font: inherit; font-size: 13px; cursor: pointer; }
+  .chip span { color: var(--muted); margin-left: 4px; }
+  .chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  .chip[aria-pressed="true"] span { color: inherit; }
+  .chip:disabled { opacity: .45; cursor: default; }
+  .status { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 14px; margin-bottom: 12px; }
+  .status button { border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; padding: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+  .card h3 { font-size: 15.5px; margin: 0; line-height: 1.35; }
+  .card h3 a { color: inherit; text-decoration: none; }
+  .card h3 a:hover { color: var(--accent); text-decoration: underline; }
+  .kpi { align-self: flex-start; background: var(--kpi-soft); color: var(--kpi); font-weight: 600; font-size: 12.5px; border-radius: 6px; padding: 3px 8px; }
+  .card p { margin: 0; color: var(--muted); }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+  .tag { font-size: 12px; border: 1px solid var(--line); border-radius: 6px; padding: 2px 7px; color: var(--muted); background: var(--bg); cursor: pointer; }
+  .tag:hover { border-color: var(--accent); color: var(--accent); }
+  .date { font-size: 13px; color: var(--muted); }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+  footer.wrap { color: var(--muted); font-size: 13px; padding-bottom: 32px; }
+  @media (max-width: 760px) { .controls, .controls.blog { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Explore</h1>
+        <p class="sub">Acclero Technologies solutions and insights, by industry and offering.</p>
+      </div>
+      <div class="src">Source: <a href="https://www.acclerotech.com" rel="noopener">acclerotech.com</a></div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" id="tab-solutions" aria-selected="true" data-tab="solutions">Solutions<span class="count-pill" id="n-solutions">–</span></button>
+      <button role="tab" id="tab-blog" aria-selected="false" data-tab="blog">Blog<span class="count-pill" id="n-blog">–</span></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="controls" id="controls">
+    <input type="search" id="q" placeholder="Search titles, KPIs and summaries…" aria-label="Search">
+    <select id="f-industry" aria-label="Industry"></select>
+    <select id="f-type" aria-label="Solution type"></select>
+    <select id="f-sort" aria-label="Sort"></select>
+  </div>
+  <div class="offerings" id="offerings" aria-label="Filter by offering"></div>
+  <div class="status"><span id="result-count" aria-live="polite"></span><button id="clear" hidden>Clear filters</button></div>
+  <div class="grid" id="results"></div>
+</main>
+
+<footer class="wrap">Content summarised from acclerotech.com; follow each card's link for the full page. Built from <code>data/catalog.json</code>.</footer>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const state = { tab: "solutions", q: "", industry: "", type: "", offering: "", sort: "" };
+  let data;
+
+  const fmtDate = (iso) => new Date(iso + "T00:00:00").toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
+  const uniq = (arr) => [...new Set(arr.filter(Boolean))].sort((a, b) => a.localeCompare(b));
+  const options = (sel, label, values, current) => {
+    sel.innerHTML = `<option value="">${esc(label)}</option>` +
+      values.map((v) => `<option value="${esc(v)}"${v === current ? " selected" : ""}>${esc(v)}</option>`).join("");
+  };
+
+  function readHash() {
+    const p = new URLSearchParams(location.hash.slice(1));
+    state.tab = p.get("tab") === "blog" ? "blog" : "solutions";
+    for (const k of ["q", "industry", "type", "offering", "sort"]) state[k] = p.get(k) || "";
+  }
+  function writeHash() {
+    const p = new URLSearchParams();
+    for (const [k, v] of Object.entries(state)) if (v && !(k === "tab" && v === "solutions")) p.set(k, v);
+    const h = p.toString();
+    history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
+  }
+
+  function matches(item, fields) {
+    if (state.offering && item.offering !== state.offering) return false;
+    if (state.tab === "solutions") {
+      if (state.industry && item.industry !== state.industry) return false;
+      if (state.type && item.type !== state.type) return false;
+    }
+    if (!state.q) return true;
+    const hay = fields.map((f) => item[f] || "").join(" ").toLowerCase();
+    return state.q.toLowerCase().split(/\s+/).filter(Boolean).every((t) => hay.includes(t));
+  }
+
+  function renderControls() {
+    const isSol = state.tab === "solutions";
+    for (const b of document.querySelectorAll("nav.tabs button")) b.setAttribute("aria-selected", String(b.dataset.tab === state.tab));
+    $("controls").classList.toggle("blog", !isSol);
+    $("f-industry").hidden = $("f-type").hidden = !isSol;
+    $("q").placeholder = isSol ? "Search titles, KPIs and summaries…" : "Search post titles and summaries…";
+    $("q").value = state.q;
+    options($("f-industry"), "All industries", uniq(data.solutions.map((s) => s.industry)), state.industry);
+    options($("f-type"), "All types", uniq(data.solutions.map((s) => s.type)), state.type);
+    options($("f-sort"), isSol ? "Title A–Z" : "Newest first", isSol ? ["Industry"] : ["Oldest first"], state.sort);
+  }
+
+  function render() {
+    const isSol = state.tab === "solutions";
+    const list = isSol ? data.solutions : data.blog;
+    const fields = isSol ? ["title", "kpi", "summary", "industry", "offering", "type"] : ["title", "summary", "offering"];
+
+    // Offering chips with counts that reflect the other active filters.
+    const saved = state.offering; state.offering = "";
+    const base = list.filter((i) => matches(i, fields));
+    state.offering = saved;
+    const counts = {};
+    for (const i of base) counts[i.offering] = (counts[i.offering] || 0) + 1;
+    $("offerings").innerHTML = data.offerings.map((o) => {
+      const n = counts[o.name] || 0, on = state.offering === o.name;
+      return `<button class="chip" title="${esc(o.description)}" data-offering="${esc(o.name)}" aria-pressed="${on}"${!n && !on ? " disabled" : ""}>${esc(o.name.replace(/ Optimization$/, ""))}<span>${n}</span></button>`;
+    }).join("");
+
+    let rows = base.filter((i) => !state.offering || i.offering === state.offering);
+    if (isSol && state.sort === "Industry") rows = [...rows].sort((a, b) => a.industry.localeCompare(b.industry) || a.title.localeCompare(b.title));
+    if (!isSol && state.sort === "Oldest first") rows = [...rows].reverse();
+
+    $("result-count").textContent = `${rows.length} of ${list.length} ${isSol ? "solutions" : "posts"}`;
+    $("clear").hidden = !(state.q || state.industry || state.type || state.offering);
+
+    $("results").innerHTML = rows.length ? rows.map((i) => isSol ? `
+      <article class="card">
+        <h3><a href="${esc(i.source_url)}" target="_blank" rel="noopener">${esc(i.title)}</a></h3>
+        ${i.kpi ? `<span class="kpi">KPI: ${esc(i.kpi)}</span>` : ""}
+        <p>${esc(i.summary)}</p>
+        <div class="meta">
+          <span class="tag" data-set="industry" data-val="${esc(i.industry)}">${esc(i.industry)}</span>
+          <span class="tag" data-set="offering" data-val="${esc(i.offering)}">${esc(i.offering)}</span>
+          <span class="tag" data-set="type" data-val="${esc(i.type)}">${esc(i.type)}</span>
+        </div>
+      </article>` : `
+      <article class="card">
+        <span class="date">${esc(fmtDate(i.date))}</span>
+        <h3><a href="${esc(i.source_url)}" target="_blank" rel="noopener">${esc(i.title)}</a></h3>
+        <p>${esc(i.summary)}</p>
+        <div class="meta"><span class="tag" data-set="offering" data-val="${esc(i.offering)}">${esc(i.offering)}</span></div>
+      </article>`).join("") : `<div class="empty">Nothing matches these filters.</div>`;
+    writeHash();
+  }
+
+  function bind() {
+    document.querySelector("nav.tabs").addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b || b.dataset.tab === state.tab) return;
+      Object.assign(state, { tab: b.dataset.tab, industry: "", type: "", offering: "", sort: "" });
+      renderControls(); render();
+    });
+    let t; $("q").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 120); });
+    $("f-industry").addEventListener("change", (e) => { state.industry = e.target.value; render(); });
+    $("f-type").addEventListener("change", (e) => { state.type = e.target.value; render(); });
+    $("f-sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+    $("offerings").addEventListener("click", (e) => {
+      const c = e.target.closest(".chip"); if (!c) return;
+      state.offering = state.offering === c.dataset.offering ? "" : c.dataset.offering; render();
+    });
+    $("results").addEventListener("click", (e) => {
+      const tag = e.target.closest(".tag"); if (!tag) return;
+      state[tag.dataset.set] = tag.dataset.val; renderControls(); render(); window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    $("clear").addEventListener("click", () => { Object.assign(state, { q: "", industry: "", type: "", offering: "" }); renderControls(); render(); });
+  }
+
+  fetch("data/catalog.json")
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((json) => {
+      data = json;
+      $("n-solutions").textContent = data.solutions.length;
+      $("n-blog").textContent = data.blog.length;
+      readHash(); bind(); renderControls(); render();
+    })
+    .catch(() => {
+      $("results").innerHTML = `<div class="empty">Couldn't load data/catalog.json. If you opened this file directly, serve the folder instead (for example <code>python3 -m http.server</code>).</div>`;
+    });
+})();
+</script>
+</body>
+</html>
